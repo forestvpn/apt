@@ -1,0 +1,35 @@
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA512
+
+Origin: ForestVPN
+Label: ForestVPN
+Suite: stable
+Codename: stable
+Date: Sat, 05 Dec 2026 22:14:45 +0000
+Architectures: amd64 arm64
+Components: main
+Acquire-By-Hash: yes
+Description: ForestVPN node packages
+MD5Sum:
+ 81329ad20f4be6f4c39e1f6b4b6d4047           140258 main/binary-amd64/Packages
+ 277b8d27ff3c9a8b9047f93c069616e1            20425 main/binary-amd64/Packages.gz
+ 2b496280911a4a359a2e3574145074f5            26070 main/binary-arm64/Packages
+ ac905fc396109fa27300aa50631c7414             3869 main/binary-arm64/Packages.gz
+SHA1:
+ 25974341ecf85fd439bb512d2bceabf14913766b           140258 main/binary-amd64/Packages
+ e90b74d61422bd80750444401fdd991ebff0510d            20425 main/binary-amd64/Packages.gz
+ e54a8632f421213a03a2029aec243789001fdf71            26070 main/binary-arm64/Packages
+ 405309638f4157746961a5525cd7cd739f852a3f             3869 main/binary-arm64/Packages.gz
+SHA256:
+ b01d566cbeb8ee3a7c3caa0e1bfcc2506f4193b1e981245e66a5dc403846c0b1           140258 main/binary-amd64/Packages
+ 442fe906e31e6fd2b15f911adcb98326bdf5576dfee146cac63f58bfd5730133            20425 main/binary-amd64/Packages.gz
+ 273e9cafc577ce299c8b61adf5bde2bbad3bc3ab00b4fc93647904f9ea776493            26070 main/binary-arm64/Packages
+ f9965c7b6d5aab952af4c3054598dc420110ccd8c8551ba333e359874d7f9ac5             3869 main/binary-arm64/Packages.gz
+-----BEGIN PGP SIGNATURE-----
+
+iJEEARYKADkWIQSCbP/ttwzoHiQ5kiOp1834QPanHAUCaxSM1RsUgAAAAAAEAA5t
+YW51MiwyLjUrMS4xMiwwLDMACgkQqdfN+ED2pxxIvAEAq2nvmNtlt1NWEtKAayUI
+WWxZE5sGxa6TSqzuWfVWzUUA/2TGy5+6OEbp0WsM6jT3K/moqnTIYfzZli9vKgI+
+HdsM
+=qycu
+-----END PGP SIGNATURE-----

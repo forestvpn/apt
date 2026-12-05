@@ -1,0 +1,2140 @@
+Package: forestvpn-carrier
+Version: 0.3.10+git1d4330d77e
+Section: net
+Priority: optional
+Architecture: amd64
+Maintainer: ForestVPN Ops <ops@fvpn.net>
+Installed-Size: 1749
+Pre-Depends: adduser
+Depends: ca-certificates
+Homepage: https://fvpn.net
+Description: ForestVPN edge-carrier origin (carrierd).
+ Terminates the WSS connection a CDN's edge hands off after checking a shared secret, and
+ pumps one UDP datagram per WS binary message to and from the local quantum tunnel. Not a
+ tunnel hop: it never parses a WireGuard packet, only counts and rate-limits datagrams.
+ Also ships forestvpn-carrier-direct.service (ADR 0090): the same binary in "direct" mode,
+ dialled straight at TCP 443 with no CDN in between, admitted by exitd's own installed-session
+ file rather than a shared secret. Inert until the forestvpn.carrier role tags a node for it.
+Filename: pool/main/forestvpn-carrier_0.3.10+git1d4330d77e_amd64.deb
+Size: 1012804
+MD5sum: bfc950809dae8c656b0844e11cd0498f
+SHA1: 803be6765f065bec47e3e697e392c8e2cbf112e8
+SHA256: 1b74aeae1743589328ab7a56a913215ada2dfb766c943c226a83a6ef3e8f407b
+
+Package: forestvpn-carrier
+Version: 0.3.10+git78dbece926
+Section: net
+Priority: optional
+Architecture: amd64
+Maintainer: ForestVPN Ops <ops@fvpn.net>
+Installed-Size: 1734
+Pre-Depends: adduser
+Depends: ca-certificates
+Homepage: https://fvpn.net
+Description: ForestVPN edge-carrier origin (carrierd).
+ Terminates the WSS connection a CDN's edge hands off after checking a shared secret, and
+ pumps one UDP datagram per WS binary message to and from the local quantum tunnel. Not a
+ tunnel hop: it never parses a WireGuard packet, only counts and rate-limits datagrams.
+ Also ships forestvpn-carrier-direct.service (ADR 0090): the same binary in "direct" mode,
+ dialled straight at TCP 443 with no CDN in between, admitted by exitd's own installed-session
+ file rather than a shared secret. Inert until the forestvpn.carrier role tags a node for it.
+Filename: pool/main/forestvpn-carrier_0.3.10+git78dbece926_amd64.deb
+Size: 1002884
+MD5sum: 6e1dd5dbc5e58e803114f5761f5cbec7
+SHA1: d19cde68ab615dea3ded336d2539eb36004d3ab9
+SHA256: b39e13f4b2db019096efbb53769210b322b9d0743d0492145337f7439b220bc6
+
+Package: forestvpn-carrier
+Version: 0.3.10+git80b046de6e
+Section: net
+Priority: optional
+Architecture: amd64
+Maintainer: ForestVPN Ops <ops@fvpn.net>
+Installed-Size: 1749
+Pre-Depends: adduser
+Depends: ca-certificates
+Homepage: https://fvpn.net
+Description: ForestVPN edge-carrier origin (carrierd).
+ Terminates the WSS connection a CDN's edge hands off after checking a shared secret, and
+ pumps one UDP datagram per WS binary message to and from the local quantum tunnel. Not a
+ tunnel hop: it never parses a WireGuard packet, only counts and rate-limits datagrams.
+ Also ships forestvpn-carrier-direct.service (ADR 0090): the same binary in "direct" mode,
+ dialled straight at TCP 443 with no CDN in between, admitted by exitd's own installed-session
+ file rather than a shared secret. Inert until the forestvpn.carrier role tags a node for it.
+Filename: pool/main/forestvpn-carrier_0.3.10+git80b046de6e_amd64.deb
+Size: 1013038
+MD5sum: c81635af5a0ef715ba3affc7f6855d96
+SHA1: 88508cb83f4b204fcf364fe830d42fcccf4e59b5
+SHA256: 6d1a3e7eaffe69f088ecc59a7fa68a0cdd7b963010e983d05ef94578a6780c67
+
+Package: forestvpn-carrier
+Version: 0.3.10+git84539fa8a9
+Section: net
+Priority: optional
+Architecture: amd64
+Maintainer: ForestVPN Ops <ops@fvpn.net>
+Installed-Size: 1724
+Pre-Depends: adduser
+Depends: ca-certificates
+Homepage: https://fvpn.net
+Description: ForestVPN edge-carrier origin (carrierd).
+ Terminates the WSS connection a CDN's edge hands off after checking a shared secret, and
+ pumps one UDP datagram per WS binary message to and from the local quantum tunnel. Not a
+ tunnel hop: it never parses a WireGuard packet, only counts and rate-limits datagrams.
+ Also ships forestvpn-carrier-direct.service (ADR 0090): the same binary in "direct" mode,
+ dialled straight at TCP 443 with no CDN in between, admitted by exitd's own installed-session
+ file rather than a shared secret. Inert until the forestvpn.carrier role tags a node for it.
+Filename: pool/main/forestvpn-carrier_0.3.10+git84539fa8a9_amd64.deb
+Size: 995086
+MD5sum: 24b8a96c0b8513eb244595b4c2a4c894
+SHA1: f216a72827dd592946750afe9a179298543dc13f
+SHA256: 1bd81b871a91efaa3634ae135260e322a6a900fc9e8e378e969dccc3bf3e897b
+
+Package: forestvpn-carrier
+Version: 0.3.10.1+gitf6f682a4b6
+Section: net
+Priority: optional
+Architecture: amd64
+Maintainer: ForestVPN Ops <ops@fvpn.net>
+Installed-Size: 1744
+Pre-Depends: adduser
+Depends: ca-certificates
+Homepage: https://fvpn.net
+Description: ForestVPN edge-carrier origin (carrierd).
+ Terminates the WSS connection a CDN's edge hands off after checking a shared secret, and
+ pumps one UDP datagram per WS binary message to and from the local quantum tunnel. Not a
+ tunnel hop: it never parses a WireGuard packet, only counts and rate-limits datagrams.
+ Also ships forestvpn-carrier-direct.service (ADR 0090): the same binary in "direct" mode,
+ dialled straight at TCP 443 with no CDN in between, admitted by exitd's own installed-session
+ file rather than a shared secret. Inert until the forestvpn.carrier role tags a node for it.
+Filename: pool/main/forestvpn-carrier_0.3.10.1+gitf6f682a4b6_amd64.deb
+Size: 1009228
+MD5sum: 31a2ffaabe2177103384a3e85731b0a5
+SHA1: 4c1974b5ba14b3f261c87280cc6883f0e39d7d26
+SHA256: ac62ad9ed2f339e87d39f5348551ea4fca11c378a9eae4bec381755b8859184c
+
+Package: forestvpn-carrier
+Version: 0.3.10.2+git77fb10de25
+Section: net
+Priority: optional
+Architecture: amd64
+Maintainer: ForestVPN Ops <ops@fvpn.net>
+Installed-Size: 1754
+Pre-Depends: adduser
+Depends: ca-certificates
+Homepage: https://fvpn.net
+Description: ForestVPN edge-carrier origin (carrierd).
+ Terminates the WSS connection a CDN's edge hands off after checking a shared secret, and
+ pumps one UDP datagram per WS binary message to and from the local quantum tunnel. Not a
+ tunnel hop: it never parses a WireGuard packet, only counts and rate-limits datagrams.
+ Also ships forestvpn-carrier-direct.service (ADR 0090): the same binary in "direct" mode,
+ dialled straight at TCP 443 with no CDN in between, admitted by exitd's own installed-session
+ file rather than a shared secret. Inert until the forestvpn.carrier role tags a node for it.
+Filename: pool/main/forestvpn-carrier_0.3.10.2+git77fb10de25_amd64.deb
+Size: 1015390
+MD5sum: be25398ae02dd759f86e48466dee7dcf
+SHA1: ff215b284d9066a2ab4495e4e3d673266ba27a54
+SHA256: 3ea02803479d214d5180b50e4631e7abea8c3ba18aa169604ae44692b3adb782
+
+Package: forestvpn-carrier
+Version: 0.3.8+git3ce49ea5f
+Section: net
+Priority: optional
+Architecture: amd64
+Maintainer: ForestVPN Ops <ops@fvpn.net>
+Installed-Size: 1398
+Pre-Depends: adduser
+Depends: ca-certificates
+Homepage: https://fvpn.net
+Description: ForestVPN edge-carrier origin (carrierd).
+ Terminates the WSS connection a CDN's edge hands off after checking a shared secret, and
+ pumps one UDP datagram per WS binary message to and from the local quantum tunnel. Not a
+ tunnel hop: it never parses a WireGuard packet, only counts and rate-limits datagrams.
+Filename: pool/main/forestvpn-carrier_0.3.8+git3ce49ea5f_amd64.deb
+Size: 804314
+MD5sum: 12e29ae96ed1d035a473bae5cbf3a3b9
+SHA1: e855b584bd8ded6b84a11a4f3860e3d87afed90d
+SHA256: bf764ec452cafdd571fb989b3084bfe7c0513567fa85f859478b9eb9814e891b
+
+Package: forestvpn-carrier
+Version: 0.3.8.1+git47bf860f1
+Section: net
+Priority: optional
+Architecture: amd64
+Maintainer: ForestVPN Ops <ops@fvpn.net>
+Installed-Size: 1398
+Pre-Depends: adduser
+Depends: ca-certificates
+Homepage: https://fvpn.net
+Description: ForestVPN edge-carrier origin (carrierd).
+ Terminates the WSS connection a CDN's edge hands off after checking a shared secret, and
+ pumps one UDP datagram per WS binary message to and from the local quantum tunnel. Not a
+ tunnel hop: it never parses a WireGuard packet, only counts and rate-limits datagrams.
+Filename: pool/main/forestvpn-carrier_0.3.8.1+git47bf860f1_amd64.deb
+Size: 804338
+MD5sum: cdbe1172ed235f234d5627af94bf5fd0
+SHA1: 235a3a7428b8cdd8c38bc93dbd80ade9edbaa7f5
+SHA256: 75ad12c7bcadba8f58d93e5556a1072d0117b5feb8e09bcea8ab4136be4e98e7
+
+Package: forestvpn-carrier
+Version: 0.3.8.2+git9ec64ad0b
+Section: net
+Priority: optional
+Architecture: amd64
+Maintainer: ForestVPN Ops <ops@fvpn.net>
+Installed-Size: 1398
+Pre-Depends: adduser
+Depends: ca-certificates
+Homepage: https://fvpn.net
+Description: ForestVPN edge-carrier origin (carrierd).
+ Terminates the WSS connection a CDN's edge hands off after checking a shared secret, and
+ pumps one UDP datagram per WS binary message to and from the local quantum tunnel. Not a
+ tunnel hop: it never parses a WireGuard packet, only counts and rate-limits datagrams.
+Filename: pool/main/forestvpn-carrier_0.3.8.2+git9ec64ad0b_amd64.deb
+Size: 804340
+MD5sum: 3cc8319dd3ff5050bf1167e812cb79e5
+SHA1: 6b5d4fb2a19df56410b232c0c3cea1fb058bfd6e
+SHA256: f254a9ed5037579936a16a4c6f653c1d689620a7b9b4af1ee991553e74bfe377
+
+Package: forestvpn-carrier
+Version: 0.3.8.3+git7786833
+Section: net
+Priority: optional
+Architecture: amd64
+Maintainer: ForestVPN Ops <ops@fvpn.net>
+Installed-Size: 1398
+Pre-Depends: adduser
+Depends: ca-certificates
+Homepage: https://fvpn.net
+Description: ForestVPN edge-carrier origin (carrierd).
+ Terminates the WSS connection a CDN's edge hands off after checking a shared secret, and
+ pumps one UDP datagram per WS binary message to and from the local quantum tunnel. Not a
+ tunnel hop: it never parses a WireGuard packet, only counts and rate-limits datagrams.
+Filename: pool/main/forestvpn-carrier_0.3.8.3+git7786833_amd64.deb
+Size: 804338
+MD5sum: 9563efd69afec515bb03086fdb24020e
+SHA1: f73e3b3127daadcf8eff3ef349a49a549adc8960
+SHA256: 0d6e05f44125c3937e098a9beb361605d8ba34df01713d5f9037fe30eceb609e
+
+Package: forestvpn-carrier
+Version: 0.3.8.4+git340d47a
+Section: net
+Priority: optional
+Architecture: amd64
+Maintainer: ForestVPN Ops <ops@fvpn.net>
+Installed-Size: 1398
+Pre-Depends: adduser
+Depends: ca-certificates
+Homepage: https://fvpn.net
+Description: ForestVPN edge-carrier origin (carrierd).
+ Terminates the WSS connection a CDN's edge hands off after checking a shared secret, and
+ pumps one UDP datagram per WS binary message to and from the local quantum tunnel. Not a
+ tunnel hop: it never parses a WireGuard packet, only counts and rate-limits datagrams.
+Filename: pool/main/forestvpn-carrier_0.3.8.4+git340d47a_amd64.deb
+Size: 804336
+MD5sum: c81d24c9755500750313d493bbe67b9e
+SHA1: 9da95964e6b7fb558b88038c4611156e12700eb9
+SHA256: ec289d47998334a15ad440e13eff1ae3159c33958da8c8bec1ceb5f83fcbef07
+
+Package: forestvpn-exitd
+Version: 0.3.10+git1d4330d77e
+Section: net
+Priority: optional
+Architecture: amd64
+Maintainer: ForestVPN Ops <ops@fvpn.net>
+Installed-Size: 3947
+Depends: ca-certificates
+Recommends: forestvpn-quantum
+Homepage: https://fvpn.net
+Description: ForestVPN exit-node agent (exitd).
+ Polls the control plane for desired state, diffs it against what the quantum
+ tunnel holds, and converges: peers in and out one at a time over the UAPI,
+ counters read before removal, quotas enforced locally. No inbound port.
+Filename: pool/main/forestvpn-exitd_0.3.10+git1d4330d77e_amd64.deb
+Size: 1509760
+MD5sum: 30ab529f3f78ab76724f54272050b073
+SHA1: e92facdd818808787ef5bc9fa42ce4b1274e89d2
+SHA256: 21291ceff2d60a5fc3f5ce95531bf394ea60bf62ab21f86ee7ae5b535443947f
+
+Package: forestvpn-exitd
+Version: 0.3.10+git80b046de6e
+Section: net
+Priority: optional
+Architecture: amd64
+Maintainer: ForestVPN Ops <ops@fvpn.net>
+Installed-Size: 3971
+Depends: ca-certificates
+Recommends: forestvpn-quantum
+Homepage: https://fvpn.net
+Description: ForestVPN exit-node agent (exitd).
+ Polls the control plane for desired state, diffs it against what the quantum
+ tunnel holds, and converges: peers in and out one at a time over the UAPI,
+ counters read before removal, quotas enforced locally. No inbound port.
+Filename: pool/main/forestvpn-exitd_0.3.10+git80b046de6e_amd64.deb
+Size: 1520466
+MD5sum: eeb900164f1a3187e3699b54a0e86396
+SHA1: 26523f81749910e0aae7f61f1beb8f967bece776
+SHA256: fdbee234cf287666b45e9dc2c5319b416b6c9c53915d2b31602d418dd3f9807b
+
+Package: forestvpn-exitd
+Version: 0.3.10+git84539fa8a9
+Section: net
+Priority: optional
+Architecture: amd64
+Maintainer: ForestVPN Ops <ops@fvpn.net>
+Installed-Size: 3907
+Depends: ca-certificates
+Recommends: forestvpn-quantum
+Homepage: https://fvpn.net
+Description: ForestVPN exit-node agent (exitd).
+ Polls the control plane for desired state, diffs it against what the quantum
+ tunnel holds, and converges: peers in and out one at a time over the UAPI,
+ counters read before removal, quotas enforced locally. No inbound port.
+Filename: pool/main/forestvpn-exitd_0.3.10+git84539fa8a9_amd64.deb
+Size: 1490452
+MD5sum: 1078eec29be9489375b2b9be94473190
+SHA1: 2fbe025cdc879f4057beb169898ba6dd65d1bf85
+SHA256: 601de83e74d0996537b28a16c529d7c2fa043190e79f808db021bb6b7d1370be
+
+Package: forestvpn-exitd
+Version: 0.3.10.1+git114f2e7925
+Section: net
+Priority: optional
+Architecture: amd64
+Maintainer: ForestVPN Ops <ops@fvpn.net>
+Installed-Size: 3972
+Depends: ca-certificates
+Recommends: forestvpn-quantum
+Homepage: https://fvpn.net
+Description: ForestVPN exit-node agent (exitd).
+ Polls the control plane for desired state, diffs it against what the quantum
+ tunnel holds, and converges: peers in and out one at a time over the UAPI,
+ counters read before removal, quotas enforced locally. No inbound port.
+Filename: pool/main/forestvpn-exitd_0.3.10.1+git114f2e7925_amd64.deb
+Size: 1521212
+MD5sum: 12890047514de3400ee6cc7222a9d1cf
+SHA1: a3f7af40195ce2e20d62358b166fcb0c2ce96795
+SHA256: 2ca9701212791b97da3c37223e5ab8bb14b2eb317007db57ef7cec7790f492ce
+
+Package: forestvpn-exitd
+Version: 0.3.10.2+git77fb10de25
+Section: net
+Priority: optional
+Architecture: amd64
+Maintainer: ForestVPN Ops <ops@fvpn.net>
+Installed-Size: 3982
+Depends: ca-certificates
+Recommends: forestvpn-quantum
+Homepage: https://fvpn.net
+Description: ForestVPN exit-node agent (exitd).
+ Polls the control plane for desired state, diffs it against what the quantum
+ tunnel holds, and converges: peers in and out one at a time over the UAPI,
+ counters read before removal, quotas enforced locally. No inbound port.
+Filename: pool/main/forestvpn-exitd_0.3.10.2+git77fb10de25_amd64.deb
+Size: 1529218
+MD5sum: 3c951e12f3810fecb8cbbdad68350fc8
+SHA1: 4a8d5beccac6634061440f8ecd3c271d873b8109
+SHA256: cb36558e5b3d0288838ae41fece3cd50d7e35ca737fc6f03ca035c1b1cc1a3ac
+
+Package: forestvpn-exitd
+Version: 0.3.12.1+git24bb43074b
+Section: net
+Priority: optional
+Architecture: amd64
+Maintainer: ForestVPN Ops <ops@fvpn.net>
+Installed-Size: 3960
+Depends: ca-certificates
+Recommends: forestvpn-quantum
+Homepage: https://fvpn.net
+Description: ForestVPN exit-node agent (exitd).
+ Polls the control plane for desired state, diffs it against what the quantum
+ tunnel holds, and converges: peers in and out one at a time over the UAPI,
+ counters read before removal, quotas enforced locally. No inbound port.
+Filename: pool/main/forestvpn-exitd_0.3.12.1+git24bb43074b_amd64.deb
+Size: 1510326
+MD5sum: 2f30f564cf6c5531af3739cf94df00dd
+SHA1: 24b9fc1b001d682bc1ca5284c20c26415762595e
+SHA256: 0dcc50d62942a988b8794d0bd9b508961422e53c46f15c817f29ad64ff82ec74
+
+Package: forestvpn-exitd
+Version: 0.3.6+git8c7a1d8.1
+Section: net
+Priority: optional
+Architecture: amd64
+Maintainer: ForestVPN Ops <ops@fvpn.net>
+Installed-Size: 2443
+Depends: forestvpn-quantum, ca-certificates
+Homepage: https://fvpn.net
+Description: ForestVPN exit-node agent (exitd).
+ Polls the control plane for desired state, diffs it against what the quantum
+ tunnel holds, and converges: peers in and out one at a time over the UAPI,
+ counters read before removal, quotas enforced locally. No inbound port.
+Filename: pool/main/forestvpn-exitd_0.3.6+git8c7a1d8.1_amd64.deb
+Size: 1369478
+MD5sum: 25d41878ef889802f1068824660f939b
+SHA1: a4bad8a689df56391dd6f79d9a9db07eba176f0a
+SHA256: ba95f70a14e5a424098bf46159404cc166d0aa18b96fd2855cc6cc007fc0baa2
+
+Package: forestvpn-exitd
+Version: 0.3.6+git8c7a1d8.2
+Section: net
+Priority: optional
+Architecture: amd64
+Maintainer: ForestVPN Ops <ops@fvpn.net>
+Installed-Size: 2443
+Depends: forestvpn-quantum, ca-certificates
+Homepage: https://fvpn.net
+Description: ForestVPN exit-node agent (exitd).
+ Polls the control plane for desired state, diffs it against what the quantum
+ tunnel holds, and converges: peers in and out one at a time over the UAPI,
+ counters read before removal, quotas enforced locally. No inbound port.
+Filename: pool/main/forestvpn-exitd_0.3.6+git8c7a1d8.2_amd64.deb
+Size: 1370006
+MD5sum: c013742408110af218aaf3f6edc4b7f6
+SHA1: 6458dee9e8e60a1c53fdf0f7050075a2440adf6d
+SHA256: c39de1caf9757708ba4e06f254bccf3e52c7a2ad7b88981a95d49cdf885989c5
+
+Package: forestvpn-exitd
+Version: 0.3.6+git8c7a1d8
+Section: net
+Priority: optional
+Architecture: amd64
+Maintainer: ForestVPN Ops <ops@fvpn.net>
+Installed-Size: 2443
+Depends: forestvpn-quantum, ca-certificates
+Homepage: https://fvpn.net
+Description: ForestVPN exit-node agent (exitd).
+ Polls the control plane for desired state, diffs it against what the quantum
+ tunnel holds, and converges: peers in and out one at a time over the UAPI,
+ counters read before removal, quotas enforced locally. No inbound port.
+Filename: pool/main/forestvpn-exitd_0.3.6+git8c7a1d8_amd64.deb
+Size: 1369468
+MD5sum: 5c1126c350bb5007e2969ac8d724b358
+SHA1: 26c3db2f59851df7846bb21c9bd52be649b66dcc
+SHA256: 3c3f802fcdaf166e332f12aa7486210c40641fb756701b383b6632170ac5d506
+
+Package: forestvpn-exitd
+Version: 0.3.7+git26f064b.750f94f
+Section: net
+Priority: optional
+Architecture: amd64
+Maintainer: ForestVPN Ops <ops@fvpn.net>
+Installed-Size: 3872
+Depends: ca-certificates
+Recommends: forestvpn-quantum
+Homepage: https://fvpn.net
+Description: ForestVPN exit-node agent (exitd).
+ Polls the control plane for desired state, diffs it against what the quantum
+ tunnel holds, and converges: peers in and out one at a time over the UAPI,
+ counters read before removal, quotas enforced locally. No inbound port.
+Filename: pool/main/forestvpn-exitd_0.3.7+git26f064b.750f94f_amd64.deb
+Size: 1470136
+MD5sum: 15b73dd5be2889bb19d0656a107050a3
+SHA1: 9f4dcd83b8f7ed50d5fce0c343e64a96015d87c1
+SHA256: 5ed5408981d8b85499839178d2cbdfb9b8a8f076d89fb13707d54f1c5ac58d25
+
+Package: forestvpn-exitd
+Version: 0.3.7+git4b8f0bd97
+Section: net
+Priority: optional
+Architecture: amd64
+Maintainer: ForestVPN Ops <ops@fvpn.net>
+Installed-Size: 3873
+Depends: ca-certificates
+Recommends: forestvpn-quantum
+Homepage: https://fvpn.net
+Description: ForestVPN exit-node agent (exitd).
+ Polls the control plane for desired state, diffs it against what the quantum
+ tunnel holds, and converges: peers in and out one at a time over the UAPI,
+ counters read before removal, quotas enforced locally. No inbound port.
+Filename: pool/main/forestvpn-exitd_0.3.7+git4b8f0bd97_amd64.deb
+Size: 1470518
+MD5sum: 2c51db31b1b3ab83d2b46a42db3df653
+SHA1: a39c733b96c9435b68b48d17b4a88be557a445b2
+SHA256: f16a1df415ee241895e7c2d0adb152ec51e33702eb62438774fd8b3eeeb1d288
+
+Package: forestvpn-exitd
+Version: 0.3.7+git69afb40.f44a321
+Section: net
+Priority: optional
+Architecture: amd64
+Maintainer: ForestVPN Ops <ops@fvpn.net>
+Installed-Size: 3872
+Depends: ca-certificates
+Recommends: forestvpn-quantum
+Homepage: https://fvpn.net
+Description: ForestVPN exit-node agent (exitd).
+ Polls the control plane for desired state, diffs it against what the quantum
+ tunnel holds, and converges: peers in and out one at a time over the UAPI,
+ counters read before removal, quotas enforced locally. No inbound port.
+Filename: pool/main/forestvpn-exitd_0.3.7+git69afb40.f44a321_amd64.deb
+Size: 1470636
+MD5sum: 9cd841afbae095275d23d8a2fcbf6d6a
+SHA1: e5bf5791a5a81ab1a1a826f9f393a275fb66ff54
+SHA256: e913c886adf6377e3c5e1493813be0a06646bc91bbc1dd84a59cadee63808f30
+
+Package: forestvpn-exitd
+Version: 0.3.7+git71e4c4f
+Section: net
+Priority: optional
+Architecture: amd64
+Maintainer: ForestVPN Ops <ops@fvpn.net>
+Installed-Size: 3873
+Depends: ca-certificates
+Recommends: forestvpn-quantum
+Homepage: https://fvpn.net
+Description: ForestVPN exit-node agent (exitd).
+ Polls the control plane for desired state, diffs it against what the quantum
+ tunnel holds, and converges: peers in and out one at a time over the UAPI,
+ counters read before removal, quotas enforced locally. No inbound port.
+Filename: pool/main/forestvpn-exitd_0.3.7+git71e4c4f_amd64.deb
+Size: 1470484
+MD5sum: 6f084d965a84c3ee461131863c9daefa
+SHA1: 10c56d4c7279a3e6fd8686c840745a9947c2aa55
+SHA256: 0e07a51853f2b0eaff33e74088cad67fba38d097ae7ee3d1b6490ddfd78914e3
+
+Package: forestvpn-exitd
+Version: 0.3.7+git7820a7f
+Section: net
+Priority: optional
+Architecture: amd64
+Maintainer: ForestVPN Ops <ops@fvpn.net>
+Installed-Size: 3781
+Depends: forestvpn-quantum, ca-certificates
+Homepage: https://fvpn.net
+Description: ForestVPN exit-node agent (exitd).
+ Polls the control plane for desired state, diffs it against what the quantum
+ tunnel holds, and converges: peers in and out one at a time over the UAPI,
+ counters read before removal, quotas enforced locally. No inbound port.
+Filename: pool/main/forestvpn-exitd_0.3.7+git7820a7f_amd64.deb
+Size: 1423040
+MD5sum: 2873c594d559918961eb129686e5cbce
+SHA1: 93c36e85c95fb68f8dacc53f863d4b252f4e776a
+SHA256: 9172b0ef5f5be15cd240ab7b19e06577b923eb50a38b259ca23f1a89b5677f34
+
+Package: forestvpn-exitd
+Version: 0.3.7+git7d9655b.e6ce2df
+Section: net
+Priority: optional
+Architecture: amd64
+Maintainer: ForestVPN Ops <ops@fvpn.net>
+Installed-Size: 3868
+Depends: ca-certificates
+Recommends: forestvpn-quantum
+Homepage: https://fvpn.net
+Description: ForestVPN exit-node agent (exitd).
+ Polls the control plane for desired state, diffs it against what the quantum
+ tunnel holds, and converges: peers in and out one at a time over the UAPI,
+ counters read before removal, quotas enforced locally. No inbound port.
+Filename: pool/main/forestvpn-exitd_0.3.7+git7d9655b.e6ce2df_amd64.deb
+Size: 1467612
+MD5sum: 15ed521069e81b8a0479b055c23f5521
+SHA1: 8274db20dbc58ece4b8db338c2c21d69578839bd
+SHA256: ea96ced0c6dc7ffe377b909545ed1ac2ef9ff2bd1bdc1d05771eebf0193b29e1
+
+Package: forestvpn-exitd
+Version: 0.3.7+gitb5d604eda
+Section: net
+Priority: optional
+Architecture: amd64
+Maintainer: ForestVPN Ops <ops@fvpn.net>
+Installed-Size: 3871
+Depends: ca-certificates
+Recommends: forestvpn-quantum
+Homepage: https://fvpn.net
+Description: ForestVPN exit-node agent (exitd).
+ Polls the control plane for desired state, diffs it against what the quantum
+ tunnel holds, and converges: peers in and out one at a time over the UAPI,
+ counters read before removal, quotas enforced locally. No inbound port.
+Filename: pool/main/forestvpn-exitd_0.3.7+gitb5d604eda_amd64.deb
+Size: 1469444
+MD5sum: 2e57817b628b9ef22772087bf9ffabdd
+SHA1: 44a12a26da209a2ff78c332b0d67d689bbf1d028
+SHA256: 2b18680ac6a55534464b5ef04000268e35558fa7d0f499ef0e20381f7255aeb6
+
+Package: forestvpn-exitd
+Version: 0.3.7+gitf2d7621.96330bf
+Section: net
+Priority: optional
+Architecture: amd64
+Maintainer: ForestVPN Ops <ops@fvpn.net>
+Installed-Size: 3872
+Depends: ca-certificates
+Recommends: forestvpn-quantum
+Homepage: https://fvpn.net
+Description: ForestVPN exit-node agent (exitd).
+ Polls the control plane for desired state, diffs it against what the quantum
+ tunnel holds, and converges: peers in and out one at a time over the UAPI,
+ counters read before removal, quotas enforced locally. No inbound port.
+Filename: pool/main/forestvpn-exitd_0.3.7+gitf2d7621.96330bf_amd64.deb
+Size: 1470594
+MD5sum: 536eb5b719008154db4b4c9be09a090f
+SHA1: f4e1044dcbdc7cc001bca6e9dcfc8a154076e07b
+SHA256: 64c95d067788a0c21c417c37c347c2ec0cdebc0c24c6b6384d9ca0965c8cb0c6
+
+Package: forestvpn-exitd
+Version: 0.3.7+gitfe88c01
+Section: net
+Priority: optional
+Architecture: amd64
+Maintainer: ForestVPN Ops <ops@fvpn.net>
+Installed-Size: 3853
+Depends: ca-certificates
+Recommends: forestvpn-quantum
+Homepage: https://fvpn.net
+Description: ForestVPN exit-node agent (exitd).
+ Polls the control plane for desired state, diffs it against what the quantum
+ tunnel holds, and converges: peers in and out one at a time over the UAPI,
+ counters read before removal, quotas enforced locally. No inbound port.
+Filename: pool/main/forestvpn-exitd_0.3.7+gitfe88c01_amd64.deb
+Size: 1459722
+MD5sum: 4d259841af6d8b62bc81a4bf8d9e3335
+SHA1: 795be7375e7ad949268d27b853e9625f6589b3cb
+SHA256: fd6134869382bc6af72a762cd54c53394e0ef933a11aae64d7453e9e46a43b71
+
+Package: forestvpn-exitd
+Version: 0.3.8.1+git47bf860f1
+Section: net
+Priority: optional
+Architecture: amd64
+Maintainer: ForestVPN Ops <ops@fvpn.net>
+Installed-Size: 3853
+Depends: ca-certificates
+Recommends: forestvpn-quantum
+Homepage: https://fvpn.net
+Description: ForestVPN exit-node agent (exitd).
+ Polls the control plane for desired state, diffs it against what the quantum
+ tunnel holds, and converges: peers in and out one at a time over the UAPI,
+ counters read before removal, quotas enforced locally. No inbound port.
+Filename: pool/main/forestvpn-exitd_0.3.8.1+git47bf860f1_amd64.deb
+Size: 1464260
+MD5sum: c112933e49d3d3567244be156a6b6286
+SHA1: b78bab9a782c7ac4b6cdc0439c4412d1c4476f3a
+SHA256: 10f1bcf921d88b5a6c0afb9b267d9b5f76088e963e7bc92a322bd21644718c40
+
+Package: forestvpn-exitd
+Version: 0.3.8.2+git9ec64ad0b
+Section: net
+Priority: optional
+Architecture: amd64
+Maintainer: ForestVPN Ops <ops@fvpn.net>
+Installed-Size: 3853
+Depends: ca-certificates
+Recommends: forestvpn-quantum
+Homepage: https://fvpn.net
+Description: ForestVPN exit-node agent (exitd).
+ Polls the control plane for desired state, diffs it against what the quantum
+ tunnel holds, and converges: peers in and out one at a time over the UAPI,
+ counters read before removal, quotas enforced locally. No inbound port.
+Filename: pool/main/forestvpn-exitd_0.3.8.2+git9ec64ad0b_amd64.deb
+Size: 1464266
+MD5sum: 2014a677fb4484af6c6350c40736a4b7
+SHA1: febd5feccd12294785ad73879696a837c1842031
+SHA256: ba2479cd40521066b22702ad6873fce80270ce5ddbfde9a39c22570c2f3fcba7
+
+Package: forestvpn-exitd
+Version: 0.3.8.3+git7786833
+Section: net
+Priority: optional
+Architecture: amd64
+Maintainer: ForestVPN Ops <ops@fvpn.net>
+Installed-Size: 3853
+Depends: ca-certificates
+Recommends: forestvpn-quantum
+Homepage: https://fvpn.net
+Description: ForestVPN exit-node agent (exitd).
+ Polls the control plane for desired state, diffs it against what the quantum
+ tunnel holds, and converges: peers in and out one at a time over the UAPI,
+ counters read before removal, quotas enforced locally. No inbound port.
+Filename: pool/main/forestvpn-exitd_0.3.8.3+git7786833_amd64.deb
+Size: 1464262
+MD5sum: 39a3b419d507f85ffe40721c5259dd99
+SHA1: 96510a1bf16977c4c5f1145c3b89bb93f8ec01d7
+SHA256: 12fa4d90525a571ea264acb68cf930d5b0cde5ab4fdba161459844c8f92bfbb3
+
+Package: forestvpn-exitd
+Version: 0.3.8.4+git340d47a
+Section: net
+Priority: optional
+Architecture: amd64
+Maintainer: ForestVPN Ops <ops@fvpn.net>
+Installed-Size: 3853
+Depends: ca-certificates
+Recommends: forestvpn-quantum
+Homepage: https://fvpn.net
+Description: ForestVPN exit-node agent (exitd).
+ Polls the control plane for desired state, diffs it against what the quantum
+ tunnel holds, and converges: peers in and out one at a time over the UAPI,
+ counters read before removal, quotas enforced locally. No inbound port.
+Filename: pool/main/forestvpn-exitd_0.3.8.4+git340d47a_amd64.deb
+Size: 1464262
+MD5sum: ed787dcaca8af80f72e6928d956b6948
+SHA1: 71f9112bdd155dc3f01a8c9172be4d5d15708f77
+SHA256: 1b006eb1a63ea03588fbd43df82ccb2c2a0f8747ba112b627e5ba1e28300119c
+
+Package: forestvpn-exitd
+Version: 0.3.8.5+gitf6f682a4b6
+Section: net
+Priority: optional
+Architecture: amd64
+Maintainer: ForestVPN Ops <ops@fvpn.net>
+Installed-Size: 3921
+Depends: ca-certificates
+Recommends: forestvpn-quantum
+Homepage: https://fvpn.net
+Description: ForestVPN exit-node agent (exitd).
+ Polls the control plane for desired state, diffs it against what the quantum
+ tunnel holds, and converges: peers in and out one at a time over the UAPI,
+ counters read before removal, quotas enforced locally. No inbound port.
+Filename: pool/main/forestvpn-exitd_0.3.8.5+gitf6f682a4b6_amd64.deb
+Size: 1496704
+MD5sum: ea9253f08fb5b9e6e033494039912856
+SHA1: acbfc8e42de7adb8ccb60eb2359b15852e0a5f59
+SHA256: d616815a93a1f830d6da008028ea6cd5ef313c219d905feac5fe0295122d2f3e
+
+Package: forestvpn-quantum
+Version: 0.3.10+git1d4330d77e
+Section: net
+Priority: optional
+Architecture: amd64
+Maintainer: ForestVPN Ops <ops@fvpn.net>
+Installed-Size: 5804
+Depends: nftables, iproute2
+Recommends: wireguard-tools
+Homepage: https://fvpn.net
+Description: ForestVPN quantum tunnel daemon and CLI (fv).
+ A WireGuard-compatible userspace datapath with handshake and keepalive padding,
+ negotiated data obfuscation, roaming and chain forwarding. Speaks WireGuard's
+ config format and control protocol, so wg-quick habits carry over. Also ships
+ `fv up`, the account-managed client (registration, pairing, tickets, /v1/connect,
+ the ADR 0086 CDN-fallback carrier for Pro/Premium).
+Filename: pool/main/forestvpn-quantum_0.3.10+git1d4330d77e_amd64.deb
+Size: 2467596
+MD5sum: 7275b76d5fc42d1d3ddd76933d72ca90
+SHA1: fb38c1b8100e99300675866c391916be81749185
+SHA256: 3a37420d133e8ef9e94c6c1cd2f01e483b38cbcefba4b9f087fd31145d61eeed
+
+Package: forestvpn-quantum
+Version: 0.3.10+git80b046de6e
+Section: net
+Priority: optional
+Architecture: amd64
+Maintainer: ForestVPN Ops <ops@fvpn.net>
+Installed-Size: 5864
+Depends: nftables, iproute2
+Recommends: wireguard-tools
+Homepage: https://fvpn.net
+Description: ForestVPN quantum tunnel daemon and CLI (fv).
+ A WireGuard-compatible userspace datapath with handshake and keepalive padding,
+ negotiated data obfuscation, roaming and chain forwarding. Speaks WireGuard's
+ config format and control protocol, so wg-quick habits carry over. Also ships
+ `fv up`, the account-managed client (registration, pairing, tickets, /v1/connect,
+ the ADR 0086 CDN-fallback carrier for Pro/Premium).
+Filename: pool/main/forestvpn-quantum_0.3.10+git80b046de6e_amd64.deb
+Size: 2499174
+MD5sum: 5f6e11b206f4636153ce555d62a1366c
+SHA1: 4331dfe9f2720f452b0d5108211ddeb324ede04f
+SHA256: 2a407e95de8eee83af6221af9e11ee097dd28752c9704c2443066b6271b5c4d6
+
+Package: forestvpn-quantum
+Version: 0.3.10+git84539fa8a9
+Section: net
+Priority: optional
+Architecture: amd64
+Maintainer: ForestVPN Ops <ops@fvpn.net>
+Installed-Size: 5470
+Depends: nftables, iproute2
+Recommends: wireguard-tools
+Homepage: https://fvpn.net
+Description: ForestVPN quantum tunnel daemon and CLI (fv).
+ A WireGuard-compatible userspace datapath with handshake and keepalive padding,
+ negotiated data obfuscation, roaming and chain forwarding. Speaks WireGuard's
+ config format and control protocol, so wg-quick habits carry over. Also ships
+ `fv up`, the account-managed client (registration, pairing, tickets, /v1/connect,
+ the ADR 0086 CDN-fallback carrier for Pro/Premium).
+Filename: pool/main/forestvpn-quantum_0.3.10+git84539fa8a9_amd64.deb
+Size: 2298274
+MD5sum: 1910e9b1e0c212aa96558fce4cfddd09
+SHA1: 026497ba9fe59d1b958e43822875ec809a370256
+SHA256: 08459da183ce3d74cce9d42be0ab060c83573b5639b98b52c0e3b3c568855af7
+
+Package: forestvpn-quantum
+Version: 0.3.13+git8eaf58184c
+Section: net
+Priority: optional
+Architecture: amd64
+Maintainer: ForestVPN Ops <ops@fvpn.net>
+Installed-Size: 6152
+Depends: nftables, iproute2
+Recommends: wireguard-tools
+Homepage: https://fvpn.net
+Description: ForestVPN quantum tunnel daemon and CLI (fv).
+ A WireGuard-compatible userspace datapath with handshake and keepalive padding,
+ negotiated data obfuscation, roaming and chain forwarding. Speaks WireGuard's
+ config format and control protocol, so wg-quick habits carry over. Also ships
+ `fv up`, the account-managed client (registration, pairing, tickets, /v1/connect,
+ the ADR 0086 CDN-fallback carrier for Pro/Premium).
+Filename: pool/main/forestvpn-quantum_0.3.13+git8eaf58184c_amd64.deb
+Size: 2633244
+MD5sum: 53bfc9037a7cff095109dd966fd38941
+SHA1: b590f46c51182ef8b984d2fdfc34479370a46b6c
+SHA256: 73c2b3a5d84d3ec05716ed402bac3a3bf90e343fe4ab28fae89eb1e430f43eb3
+
+Package: forestvpn-quantum
+Version: 0.3.6+git8c7a1d8.1
+Section: net
+Priority: optional
+Architecture: amd64
+Maintainer: ForestVPN Ops <ops@fvpn.net>
+Installed-Size: 1399
+Depends: nftables, iproute2
+Recommends: wireguard-tools
+Homepage: https://fvpn.net
+Description: ForestVPN quantum tunnel daemon (fv).
+ A WireGuard-compatible userspace datapath with post-quantum PSK negotiation,
+ obfuscated transports, port rotation and multihop chaining. Speaks WireGuard's
+ config format and control protocol, so wg-quick habits carry over.
+Filename: pool/main/forestvpn-quantum_0.3.6+git8c7a1d8.1_amd64.deb
+Size: 739116
+MD5sum: 1d202f164f717fe101a0c2c53f29c2df
+SHA1: e3192c567bfd3cb8345e019c521298aeef0b62fe
+SHA256: c6aa59884916187cccf0bbeb4dbe219900cba1f14e7b888ceecadcc4688c604f
+
+Package: forestvpn-quantum
+Version: 0.3.6+git8c7a1d8.2
+Section: net
+Priority: optional
+Architecture: amd64
+Maintainer: ForestVPN Ops <ops@fvpn.net>
+Installed-Size: 1400
+Depends: nftables, iproute2
+Recommends: wireguard-tools
+Homepage: https://fvpn.net
+Description: ForestVPN quantum tunnel daemon (fv).
+ A WireGuard-compatible userspace datapath with post-quantum PSK negotiation,
+ obfuscated transports, port rotation and multihop chaining. Speaks WireGuard's
+ config format and control protocol, so wg-quick habits carry over.
+Filename: pool/main/forestvpn-quantum_0.3.6+git8c7a1d8.2_amd64.deb
+Size: 739634
+MD5sum: 8fd4a4184e46a9f8aacf7e8edcb18605
+SHA1: 05f089ae1d6ea495570dd049b13bd115f30f47d4
+SHA256: 227d81ad7e05dee4fa05dc12c4a5a501f673531ec1e6da0e660ba363de13a24b
+
+Package: forestvpn-quantum
+Version: 0.3.6+git8c7a1d8
+Section: net
+Priority: optional
+Architecture: amd64
+Maintainer: ForestVPN Ops <ops@fvpn.net>
+Installed-Size: 1399
+Depends: nftables, iproute2
+Recommends: wireguard-tools
+Homepage: https://fvpn.net
+Description: ForestVPN quantum tunnel daemon (fv).
+ A WireGuard-compatible userspace datapath with post-quantum PSK negotiation,
+ obfuscated transports, port rotation and multihop chaining. Speaks WireGuard's
+ config format and control protocol, so wg-quick habits carry over.
+Filename: pool/main/forestvpn-quantum_0.3.6+git8c7a1d8_amd64.deb
+Size: 739116
+MD5sum: 3aa39073dd4175ab20c9d7ca538bed80
+SHA1: 5c5f6c895fba2c75696554a90b3e10d815592f1e
+SHA256: ca6b7ccaf904d087aee42a378e8dff7622d74e10602bb64753e7b7c0b4612801
+
+Package: forestvpn-quantum
+Version: 0.3.7+git26f064b.750f94f
+Section: net
+Priority: optional
+Architecture: amd64
+Maintainer: ForestVPN Ops <ops@fvpn.net>
+Installed-Size: 2781
+Depends: nftables, iproute2
+Recommends: wireguard-tools
+Homepage: https://fvpn.net
+Description: ForestVPN quantum tunnel daemon (fv).
+ A WireGuard-compatible userspace datapath with post-quantum PSK negotiation,
+ obfuscated transports, port rotation and multihop chaining. Speaks WireGuard's
+ config format and control protocol, so wg-quick habits carry over.
+Filename: pool/main/forestvpn-quantum_0.3.7+git26f064b.750f94f_amd64.deb
+Size: 821344
+MD5sum: 57466768312d9cecffe2a94fe0790ec7
+SHA1: 12d4d1a18101441e9628e7a9af4d63badc986c23
+SHA256: 349378ea2ea6687e46342f0569d20a59ea306705dd6bf57f7cf29aeead75dce9
+
+Package: forestvpn-quantum
+Version: 0.3.7+git4b8f0bd97
+Section: net
+Priority: optional
+Architecture: amd64
+Maintainer: ForestVPN Ops <ops@fvpn.net>
+Installed-Size: 2873
+Depends: nftables, iproute2
+Recommends: wireguard-tools
+Homepage: https://fvpn.net
+Description: ForestVPN quantum tunnel daemon (fv).
+ A WireGuard-compatible userspace datapath with handshake and keepalive padding,
+ negotiated data obfuscation, roaming and chain forwarding. Speaks WireGuard's
+ config format and control protocol, so wg-quick habits carry over.
+Filename: pool/main/forestvpn-quantum_0.3.7+git4b8f0bd97_amd64.deb
+Size: 865328
+MD5sum: 3fbc4845210f6b53261817a655bf44f3
+SHA1: 66eca3b19701b8d9915b7ebd7f2e6344f6516413
+SHA256: ef3ed16f5cb3a70ac3a414cf7e2400db54954cc2b02c0c55d52867784f0683f2
+
+Package: forestvpn-quantum
+Version: 0.3.7+git69afb40.f44a321
+Section: net
+Priority: optional
+Architecture: amd64
+Maintainer: ForestVPN Ops <ops@fvpn.net>
+Installed-Size: 2781
+Depends: nftables, iproute2
+Recommends: wireguard-tools
+Homepage: https://fvpn.net
+Description: ForestVPN quantum tunnel daemon (fv).
+ A WireGuard-compatible userspace datapath with post-quantum PSK negotiation,
+ obfuscated transports, port rotation and multihop chaining. Speaks WireGuard's
+ config format and control protocol, so wg-quick habits carry over.
+Filename: pool/main/forestvpn-quantum_0.3.7+git69afb40.f44a321_amd64.deb
+Size: 821348
+MD5sum: 1ee6919724a85bcbcc286e755b0a1226
+SHA1: f582d134e701cb433d1ce46111b14ce0212455e3
+SHA256: d81eec5e0617b33fbb838685a43bd733bad1e7fba7f05df51941c69fa2e019ca
+
+Package: forestvpn-quantum
+Version: 0.3.7+git71e4c4f
+Section: net
+Priority: optional
+Architecture: amd64
+Maintainer: ForestVPN Ops <ops@fvpn.net>
+Installed-Size: 2880
+Depends: nftables, iproute2
+Recommends: wireguard-tools
+Homepage: https://fvpn.net
+Description: ForestVPN quantum tunnel daemon (fv).
+ A WireGuard-compatible userspace datapath with handshake and keepalive padding,
+ negotiated data obfuscation, roaming and chain forwarding. Speaks WireGuard's
+ config format and control protocol, so wg-quick habits carry over.
+Filename: pool/main/forestvpn-quantum_0.3.7+git71e4c4f_amd64.deb
+Size: 867502
+MD5sum: b86cff702345ef69f9e58bbc68635bd0
+SHA1: 83faa86bc421cd58b54110dc492f81e7f97ad43d
+SHA256: fb35ed5c9c58f12b76f1fa6dd10cdffbc96f23a3f2aab102ebdb8c1db582aa5f
+
+Package: forestvpn-quantum
+Version: 0.3.7+git7820a7f
+Section: net
+Priority: optional
+Architecture: amd64
+Maintainer: ForestVPN Ops <ops@fvpn.net>
+Installed-Size: 2725
+Depends: nftables, iproute2
+Recommends: wireguard-tools
+Homepage: https://fvpn.net
+Description: ForestVPN quantum tunnel daemon (fv).
+ A WireGuard-compatible userspace datapath with post-quantum PSK negotiation,
+ obfuscated transports, port rotation and multihop chaining. Speaks WireGuard's
+ config format and control protocol, so wg-quick habits carry over.
+Filename: pool/main/forestvpn-quantum_0.3.7+git7820a7f_amd64.deb
+Size: 787862
+MD5sum: 98f0992e4ed62ba80e4ede072500d738
+SHA1: 48b74d601b2296e6bf961f2b8f0cb7fb5a93c39a
+SHA256: 13eaf1881e29b69e750f6018380b32650c9a29733bc7b9e3e90aca1ec7d81a38
+
+Package: forestvpn-quantum
+Version: 0.3.7+git7d9655b.e6ce2df
+Section: net
+Priority: optional
+Architecture: amd64
+Maintainer: ForestVPN Ops <ops@fvpn.net>
+Installed-Size: 2729
+Depends: nftables, iproute2
+Recommends: wireguard-tools
+Homepage: https://fvpn.net
+Description: ForestVPN quantum tunnel daemon (fv).
+ A WireGuard-compatible userspace datapath with post-quantum PSK negotiation,
+ obfuscated transports, port rotation and multihop chaining. Speaks WireGuard's
+ config format and control protocol, so wg-quick habits carry over.
+Filename: pool/main/forestvpn-quantum_0.3.7+git7d9655b.e6ce2df_amd64.deb
+Size: 789574
+MD5sum: 02f89754e47483484f60c5d2fd944545
+SHA1: 8b84a641b57137a04080e9b9948b2c4c05de3db1
+SHA256: 120ba4ae528a90c9bad24b4ed758d08defe6598d92c73abace9c294a6828a6cc
+
+Package: forestvpn-quantum
+Version: 0.3.7+gitb5d604eda
+Section: net
+Priority: optional
+Architecture: amd64
+Maintainer: ForestVPN Ops <ops@fvpn.net>
+Installed-Size: 2781
+Depends: nftables, iproute2
+Recommends: wireguard-tools
+Homepage: https://fvpn.net
+Description: ForestVPN quantum tunnel daemon (fv).
+ A WireGuard-compatible userspace datapath with post-quantum PSK negotiation,
+ obfuscated transports, port rotation and multihop chaining. Speaks WireGuard's
+ config format and control protocol, so wg-quick habits carry over.
+Filename: pool/main/forestvpn-quantum_0.3.7+gitb5d604eda_amd64.deb
+Size: 821406
+MD5sum: 93e03e3e9277d1c71b616dff405e4934
+SHA1: e4513b5a16592ed6b5c44d7ec12dee3e4a9da39e
+SHA256: 7da04c97458e5ccb084710b5a3a9d465b0e75c21362c78b374f248b13d983772
+
+Package: forestvpn-quantum
+Version: 0.3.7+gitf2d7621.96330bf
+Section: net
+Priority: optional
+Architecture: amd64
+Maintainer: ForestVPN Ops <ops@fvpn.net>
+Installed-Size: 2781
+Depends: nftables, iproute2
+Recommends: wireguard-tools
+Homepage: https://fvpn.net
+Description: ForestVPN quantum tunnel daemon (fv).
+ A WireGuard-compatible userspace datapath with post-quantum PSK negotiation,
+ obfuscated transports, port rotation and multihop chaining. Speaks WireGuard's
+ config format and control protocol, so wg-quick habits carry over.
+Filename: pool/main/forestvpn-quantum_0.3.7+gitf2d7621.96330bf_amd64.deb
+Size: 821346
+MD5sum: ebc1e9e58bf757ac8680be9b5a19b208
+SHA1: 64fae636e3c00814b81b14b92a4df0043dd9454e
+SHA256: 54d8f44adaa61577ffdf6982da642b77bce9b1deadd3edcac30407771a740360
+
+Package: forestvpn-quantum
+Version: 0.3.7+gitfe88c01
+Section: net
+Priority: optional
+Architecture: amd64
+Maintainer: ForestVPN Ops <ops@fvpn.net>
+Installed-Size: 2728
+Depends: nftables, iproute2
+Recommends: wireguard-tools
+Homepage: https://fvpn.net
+Description: ForestVPN quantum tunnel daemon (fv).
+ A WireGuard-compatible userspace datapath with post-quantum PSK negotiation,
+ obfuscated transports, port rotation and multihop chaining. Speaks WireGuard's
+ config format and control protocol, so wg-quick habits carry over.
+Filename: pool/main/forestvpn-quantum_0.3.7+gitfe88c01_amd64.deb
+Size: 789116
+MD5sum: 14108c98d202e6cc8b7425f32d854011
+SHA1: bbaa8ef630510bb22559c8de6774148931a7208d
+SHA256: dfffd619759ad69d8d9edb14ec07df7f152679d3b2ab485720dcaf07516a3c4c
+
+Package: forestvpn-quantum
+Version: 0.3.8.1+git47bf860f1
+Section: net
+Priority: optional
+Architecture: amd64
+Maintainer: ForestVPN Ops <ops@fvpn.net>
+Installed-Size: 6023
+Depends: nftables, iproute2
+Recommends: wireguard-tools
+Homepage: https://fvpn.net
+Description: ForestVPN quantum tunnel daemon and CLI (fv).
+ A WireGuard-compatible userspace datapath with handshake and keepalive padding,
+ negotiated data obfuscation, roaming and chain forwarding. Speaks WireGuard's
+ config format and control protocol, so wg-quick habits carry over. Also ships
+ `fv up`, the account-managed client (registration, pairing, tickets, /v1/connect,
+ the ADR 0086 CDN-fallback carrier for Pro/Premium).
+Filename: pool/main/forestvpn-quantum_0.3.8.1+git47bf860f1_amd64.deb
+Size: 2560352
+MD5sum: f56af2a6107f0eb555043163ca938c78
+SHA1: 9772991113e8fcf66beb48b20f29615a514544c6
+SHA256: e331486efdca3a116eb10f4a80c29a37b02dce359cf4fe1bc82477f5199165f7
+
+Package: forestvpn-quantum
+Version: 0.3.8.2+git9ec64ad0b
+Section: net
+Priority: optional
+Architecture: amd64
+Maintainer: ForestVPN Ops <ops@fvpn.net>
+Installed-Size: 6023
+Depends: nftables, iproute2
+Recommends: wireguard-tools
+Homepage: https://fvpn.net
+Description: ForestVPN quantum tunnel daemon and CLI (fv).
+ A WireGuard-compatible userspace datapath with handshake and keepalive padding,
+ negotiated data obfuscation, roaming and chain forwarding. Speaks WireGuard's
+ config format and control protocol, so wg-quick habits carry over. Also ships
+ `fv up`, the account-managed client (registration, pairing, tickets, /v1/connect,
+ the ADR 0086 CDN-fallback carrier for Pro/Premium).
+Filename: pool/main/forestvpn-quantum_0.3.8.2+git9ec64ad0b_amd64.deb
+Size: 2560576
+MD5sum: 6f242abac5d608080ac4928fa29c2a5d
+SHA1: d1aefd355dca3610ec28f17b96fcacde719edb51
+SHA256: f422434607e976542e0a80ae14c6dc3f9a77b956fb37868a488e93008ebce3a5
+
+Package: forestvpn-quantum
+Version: 0.3.8.3+git7786833
+Section: net
+Priority: optional
+Architecture: amd64
+Maintainer: ForestVPN Ops <ops@fvpn.net>
+Installed-Size: 6023
+Depends: nftables, iproute2
+Recommends: wireguard-tools
+Homepage: https://fvpn.net
+Description: ForestVPN quantum tunnel daemon and CLI (fv).
+ A WireGuard-compatible userspace datapath with handshake and keepalive padding,
+ negotiated data obfuscation, roaming and chain forwarding. Speaks WireGuard's
+ config format and control protocol, so wg-quick habits carry over. Also ships
+ `fv up`, the account-managed client (registration, pairing, tickets, /v1/connect,
+ the ADR 0086 CDN-fallback carrier for Pro/Premium).
+Filename: pool/main/forestvpn-quantum_0.3.8.3+git7786833_amd64.deb
+Size: 2560576
+MD5sum: f73587a708e85c0d280de21a1dcaf790
+SHA1: bd61bae781b04ca08c7b179a4672c7ff270ef6ed
+SHA256: 886424a960d196ba94bc1a865e8b0cbfbf03e1749dabd5d98a6afa4466d987f0
+
+Package: forestvpn-quantum
+Version: 0.3.8.4+git340d47a
+Section: net
+Priority: optional
+Architecture: amd64
+Maintainer: ForestVPN Ops <ops@fvpn.net>
+Installed-Size: 6024
+Depends: nftables, iproute2
+Recommends: wireguard-tools
+Homepage: https://fvpn.net
+Description: ForestVPN quantum tunnel daemon and CLI (fv).
+ A WireGuard-compatible userspace datapath with handshake and keepalive padding,
+ negotiated data obfuscation, roaming and chain forwarding. Speaks WireGuard's
+ config format and control protocol, so wg-quick habits carry over. Also ships
+ `fv up`, the account-managed client (registration, pairing, tickets, /v1/connect,
+ the ADR 0086 CDN-fallback carrier for Pro/Premium).
+Filename: pool/main/forestvpn-quantum_0.3.8.4+git340d47a_amd64.deb
+Size: 2561136
+MD5sum: a1e457fb32a687c65302ff608ae369e7
+SHA1: f3b0b0e4152df77d5da00f852031b352b4def571
+SHA256: 8fbcf2305e894471d6559148d60e53a4460ee024169e83088829272ea6314ec5
+
+Package: forestvpn-quantum
+Version: 0.3.9+gitb445c553d
+Section: net
+Priority: optional
+Architecture: amd64
+Maintainer: ForestVPN Ops <ops@fvpn.net>
+Installed-Size: 6023
+Depends: nftables, iproute2
+Recommends: wireguard-tools
+Homepage: https://fvpn.net
+Description: ForestVPN quantum tunnel daemon and CLI (fv).
+ A WireGuard-compatible userspace datapath with handshake and keepalive padding,
+ negotiated data obfuscation, roaming and chain forwarding. Speaks WireGuard's
+ config format and control protocol, so wg-quick habits carry over. Also ships
+ `fv up`, the account-managed client (registration, pairing, tickets, /v1/connect,
+ the ADR 0086 CDN-fallback carrier for Pro/Premium).
+Filename: pool/main/forestvpn-quantum_0.3.9+gitb445c553d_amd64.deb
+Size: 2560238
+MD5sum: 6cd53b10933761fb9e0dc8ca684f8912
+SHA1: 45e613c82faf86964ae0c02e56ab432dcf030b65
+SHA256: 51fecf2cf736cc9a9c8708394fdc0dd6f4777a32c7c1d3a704fec2a61fb8e2f6
+
+Package: forestvpn-relay
+Version: 0.3.10+git84539fa8a9
+Section: net
+Priority: optional
+Architecture: amd64
+Maintainer: ForestVPN Ops <ops@fvpn.net>
+Installed-Size: 1425
+Pre-Depends: adduser
+Depends: nftables, ca-certificates
+Homepage: https://fvpn.net
+Description: ForestVPN access relay (HTTPS CONNECT front door).
+ Accepts one CONNECT line, checks host:port against a static allow-list, dials
+ the upstream and pumps bytes. It terminates no TLS and parses no HTTP after
+ the CONNECT, so a client's session to the control plane stays end-to-end
+ encrypted through it.
+Filename: pool/main/forestvpn-relay_0.3.10+git84539fa8a9_amd64.deb
+Size: 813550
+MD5sum: ac90a745f07f427f6c6696265f371c7c
+SHA1: 3139ad7fd35916641eebe5ab820a85175c0571e2
+SHA256: 75ee9bc9cc4989a7c698430182b9f7f4ba9f5f7f11b3989f3e09648be5e3e885
+
+Package: forestvpn-relay
+Version: 0.3.10.2+git77fb10de25
+Section: net
+Priority: optional
+Architecture: amd64
+Maintainer: ForestVPN Ops <ops@fvpn.net>
+Installed-Size: 1430
+Pre-Depends: adduser
+Depends: nftables, ca-certificates
+Homepage: https://fvpn.net
+Description: ForestVPN access relay (HTTPS CONNECT front door).
+ Accepts one CONNECT line, checks host:port against a static allow-list, dials
+ the upstream and pumps bytes. It terminates no TLS and parses no HTTP after
+ the CONNECT, so a client's session to the control plane stays end-to-end
+ encrypted through it.
+Filename: pool/main/forestvpn-relay_0.3.10.2+git77fb10de25_amd64.deb
+Size: 816314
+MD5sum: 33206443d7f9a78febb3658c1d414b1f
+SHA1: 3a15970b84cd5bee31fa11433899224c6fc3abeb
+SHA256: 652d30d809c9e892bed6f2cb940c73ac1705ba758aa6a8b6258abff8dc0c6d6d
+
+Package: forestvpn-relay
+Version: 0.3.6+git8c7a1d8.1
+Section: net
+Priority: optional
+Architecture: amd64
+Maintainer: ForestVPN Ops <ops@fvpn.net>
+Installed-Size: 1332
+Pre-Depends: adduser
+Depends: nftables, ca-certificates
+Homepage: https://fvpn.net
+Description: ForestVPN access relay (HTTPS CONNECT front door).
+ Accepts one CONNECT line, checks host:port against a static allow-list, dials
+ the upstream and pumps bytes. It terminates no TLS and parses no HTTP after
+ the CONNECT, so a client's session to the control plane stays end-to-end
+ encrypted through it.
+Filename: pool/main/forestvpn-relay_0.3.6+git8c7a1d8.1_amd64.deb
+Size: 767118
+MD5sum: 069041732c6af1423169dcf260de6868
+SHA1: e1ef17b67723f8f9ff7bd4bac3ae6b32dee7076d
+SHA256: 3e6852975d4393470fd0bf55299969aad67b49d801a749ad67eb9814bba7f52c
+
+Package: forestvpn-relay
+Version: 0.3.6+git8c7a1d8.2
+Section: net
+Priority: optional
+Architecture: amd64
+Maintainer: ForestVPN Ops <ops@fvpn.net>
+Installed-Size: 1331
+Pre-Depends: adduser
+Depends: nftables, ca-certificates
+Homepage: https://fvpn.net
+Description: ForestVPN access relay (HTTPS CONNECT front door).
+ Accepts one CONNECT line, checks host:port against a static allow-list, dials
+ the upstream and pumps bytes. It terminates no TLS and parses no HTTP after
+ the CONNECT, so a client's session to the control plane stays end-to-end
+ encrypted through it.
+Filename: pool/main/forestvpn-relay_0.3.6+git8c7a1d8.2_amd64.deb
+Size: 767052
+MD5sum: 5ee18847c23e27828fc4e10e6180f3e6
+SHA1: ec973294d46afad3cd3c6192618360154628e63a
+SHA256: 393e9f07c3e3cbdef3dedbdfc049fa67ca3c654a5a628e43caeed0f57eec1e66
+
+Package: forestvpn-relay
+Version: 0.3.6+git8c7a1d8
+Section: net
+Priority: optional
+Architecture: amd64
+Maintainer: ForestVPN Ops <ops@fvpn.net>
+Installed-Size: 1333
+Pre-Depends: adduser
+Depends: nftables, ca-certificates
+Homepage: https://fvpn.net
+Description: ForestVPN access relay (HTTPS CONNECT front door).
+ Accepts one CONNECT line, checks host:port against a static allow-list, dials
+ the upstream and pumps bytes. It terminates no TLS and parses no HTTP after
+ the CONNECT, so a client's session to the control plane stays end-to-end
+ encrypted through it.
+Filename: pool/main/forestvpn-relay_0.3.6+git8c7a1d8_amd64.deb
+Size: 767978
+MD5sum: fb071f9b111017712bd79612b0464af9
+SHA1: a048b6eef293fdd000a0e964d872a14d54413dae
+SHA256: a0d308770f90e4dead9eeb9f3ab87b1d060c03b380ab481f0dd906a9c2bcd6be
+
+Package: forestvpn-relay
+Version: 0.3.7+git26f064b.750f94f
+Section: net
+Priority: optional
+Architecture: amd64
+Maintainer: ForestVPN Ops <ops@fvpn.net>
+Installed-Size: 1336
+Pre-Depends: adduser
+Depends: nftables, ca-certificates
+Homepage: https://fvpn.net
+Description: ForestVPN access relay (HTTPS CONNECT front door).
+ Accepts one CONNECT line, checks host:port against a static allow-list, dials
+ the upstream and pumps bytes. It terminates no TLS and parses no HTTP after
+ the CONNECT, so a client's session to the control plane stays end-to-end
+ encrypted through it.
+Filename: pool/main/forestvpn-relay_0.3.7+git26f064b.750f94f_amd64.deb
+Size: 769472
+MD5sum: bd17b572345238333fbd12c295405f39
+SHA1: d5c0bc641f34ba4cf3c0d091fb16cd229b63d4d3
+SHA256: 7ba3c9d188410776465f42c1b9b1470b81448c607cf9b3fab253a964e485a68c
+
+Package: forestvpn-relay
+Version: 0.3.7+git4b8f0bd97
+Section: net
+Priority: optional
+Architecture: amd64
+Maintainer: ForestVPN Ops <ops@fvpn.net>
+Installed-Size: 1336
+Pre-Depends: adduser
+Depends: nftables, ca-certificates
+Homepage: https://fvpn.net
+Description: ForestVPN access relay (HTTPS CONNECT front door).
+ Accepts one CONNECT line, checks host:port against a static allow-list, dials
+ the upstream and pumps bytes. It terminates no TLS and parses no HTTP after
+ the CONNECT, so a client's session to the control plane stays end-to-end
+ encrypted through it.
+Filename: pool/main/forestvpn-relay_0.3.7+git4b8f0bd97_amd64.deb
+Size: 769466
+MD5sum: c6e927579457c9a4af10465bdbfd89e1
+SHA1: 7bf13f7d71be918905b5687f6c422670b72dc416
+SHA256: 2b5ffbbbc6ff76643404ac019e7c97f14f0e91f659dbed8d72a32504ca0a225f
+
+Package: forestvpn-relay
+Version: 0.3.7+git69afb40.f44a321
+Section: net
+Priority: optional
+Architecture: amd64
+Maintainer: ForestVPN Ops <ops@fvpn.net>
+Installed-Size: 1336
+Pre-Depends: adduser
+Depends: nftables, ca-certificates
+Homepage: https://fvpn.net
+Description: ForestVPN access relay (HTTPS CONNECT front door).
+ Accepts one CONNECT line, checks host:port against a static allow-list, dials
+ the upstream and pumps bytes. It terminates no TLS and parses no HTTP after
+ the CONNECT, so a client's session to the control plane stays end-to-end
+ encrypted through it.
+Filename: pool/main/forestvpn-relay_0.3.7+git69afb40.f44a321_amd64.deb
+Size: 769470
+MD5sum: 9facff4630adc968b056a3e70e8a2f50
+SHA1: f95375b57c9b7da57051e15d7b9fbd6cb80580db
+SHA256: b3220f0d6573deea69ee8d8055a87eebf218f3e187e6a98b4640615f305d6ca5
+
+Package: forestvpn-relay
+Version: 0.3.7+git71e4c4f
+Section: net
+Priority: optional
+Architecture: amd64
+Maintainer: ForestVPN Ops <ops@fvpn.net>
+Installed-Size: 1336
+Pre-Depends: adduser
+Depends: nftables, ca-certificates
+Homepage: https://fvpn.net
+Description: ForestVPN access relay (HTTPS CONNECT front door).
+ Accepts one CONNECT line, checks host:port against a static allow-list, dials
+ the upstream and pumps bytes. It terminates no TLS and parses no HTTP after
+ the CONNECT, so a client's session to the control plane stays end-to-end
+ encrypted through it.
+Filename: pool/main/forestvpn-relay_0.3.7+git71e4c4f_amd64.deb
+Size: 769464
+MD5sum: b6ad79e69de665a3cfdb554e4fb5b819
+SHA1: 901d42ab37f0d701092efa6048d4b97f09d16ca6
+SHA256: 7d4a213e74529560c7fb0b7ae2364c57bfff94d5b10a45f58d8d035cc3d5eda4
+
+Package: forestvpn-relay
+Version: 0.3.7+git7820a7f
+Section: net
+Priority: optional
+Architecture: amd64
+Maintainer: ForestVPN Ops <ops@fvpn.net>
+Installed-Size: 1331
+Pre-Depends: adduser
+Depends: nftables, ca-certificates
+Homepage: https://fvpn.net
+Description: ForestVPN access relay (HTTPS CONNECT front door).
+ Accepts one CONNECT line, checks host:port against a static allow-list, dials
+ the upstream and pumps bytes. It terminates no TLS and parses no HTTP after
+ the CONNECT, so a client's session to the control plane stays end-to-end
+ encrypted through it.
+Filename: pool/main/forestvpn-relay_0.3.7+git7820a7f_amd64.deb
+Size: 767038
+MD5sum: 5a12ed3584e5d71e62fceded916ed2f4
+SHA1: 71625410d917d45367d6b46072f83aa8e2efa6f4
+SHA256: c7ac3edd317d86b0479ccce4ac35bbca8df092a25c5e5bd5565707d3b6b0001e
+
+Package: forestvpn-relay
+Version: 0.3.7+git7d9655b.e6ce2df
+Section: net
+Priority: optional
+Architecture: amd64
+Maintainer: ForestVPN Ops <ops@fvpn.net>
+Installed-Size: 1335
+Pre-Depends: adduser
+Depends: nftables, ca-certificates
+Homepage: https://fvpn.net
+Description: ForestVPN access relay (HTTPS CONNECT front door).
+ Accepts one CONNECT line, checks host:port against a static allow-list, dials
+ the upstream and pumps bytes. It terminates no TLS and parses no HTTP after
+ the CONNECT, so a client's session to the control plane stays end-to-end
+ encrypted through it.
+Filename: pool/main/forestvpn-relay_0.3.7+git7d9655b.e6ce2df_amd64.deb
+Size: 769416
+MD5sum: 9265fed40b237bee87bb866de5e83248
+SHA1: c757a51e175a447de3d7da16a9db7254ec5e1227
+SHA256: 747b6924a889a075e80c38d7dbf3ea5a75be1acd48fd946bf66d74b459892420
+
+Package: forestvpn-relay
+Version: 0.3.7+gitb5d604eda
+Section: net
+Priority: optional
+Architecture: amd64
+Maintainer: ForestVPN Ops <ops@fvpn.net>
+Installed-Size: 1336
+Pre-Depends: adduser
+Depends: nftables, ca-certificates
+Homepage: https://fvpn.net
+Description: ForestVPN access relay (HTTPS CONNECT front door).
+ Accepts one CONNECT line, checks host:port against a static allow-list, dials
+ the upstream and pumps bytes. It terminates no TLS and parses no HTTP after
+ the CONNECT, so a client's session to the control plane stays end-to-end
+ encrypted through it.
+Filename: pool/main/forestvpn-relay_0.3.7+gitb5d604eda_amd64.deb
+Size: 769468
+MD5sum: cd789c4be016408f847b050356bbd46c
+SHA1: 9f5138876589b22b1fd015c5e2f2571818969f3d
+SHA256: 314deeb64aba037105ae09e0fa88abbeb5771d9fba2d2434f5228e4ea31bd3dd
+
+Package: forestvpn-relay
+Version: 0.3.7+gitf2d7621.96330bf
+Section: net
+Priority: optional
+Architecture: amd64
+Maintainer: ForestVPN Ops <ops@fvpn.net>
+Installed-Size: 1336
+Pre-Depends: adduser
+Depends: nftables, ca-certificates
+Homepage: https://fvpn.net
+Description: ForestVPN access relay (HTTPS CONNECT front door).
+ Accepts one CONNECT line, checks host:port against a static allow-list, dials
+ the upstream and pumps bytes. It terminates no TLS and parses no HTTP after
+ the CONNECT, so a client's session to the control plane stays end-to-end
+ encrypted through it.
+Filename: pool/main/forestvpn-relay_0.3.7+gitf2d7621.96330bf_amd64.deb
+Size: 769474
+MD5sum: 17cc94ab250bf2d83da1066cd92e4664
+SHA1: a916c332fba539f25e8b4cff489d53bef0d9bb99
+SHA256: 55e1d950b8f2a66df2edc5b955d4a30db12beb3e90d6ce11f6541ac3361bec8a
+
+Package: forestvpn-relay
+Version: 0.3.7+gitfe88c01
+Section: net
+Priority: optional
+Architecture: amd64
+Maintainer: ForestVPN Ops <ops@fvpn.net>
+Installed-Size: 1332
+Pre-Depends: adduser
+Depends: nftables, ca-certificates
+Homepage: https://fvpn.net
+Description: ForestVPN access relay (HTTPS CONNECT front door).
+ Accepts one CONNECT line, checks host:port against a static allow-list, dials
+ the upstream and pumps bytes. It terminates no TLS and parses no HTTP after
+ the CONNECT, so a client's session to the control plane stays end-to-end
+ encrypted through it.
+Filename: pool/main/forestvpn-relay_0.3.7+gitfe88c01_amd64.deb
+Size: 766970
+MD5sum: 7a1acfb668de1df7fbdb17545a247f6d
+SHA1: 9b124a51ba588db52f009eff6e84c2d2127c8848
+SHA256: e432a9a35df07c88231e04112425b2fee326ae66d7f7495e32de34508ccad0eb
+
+Package: forestvpn-relay
+Version: 0.3.7+sni1.git7d9655b0
+Section: net
+Priority: optional
+Architecture: amd64
+Maintainer: ForestVPN Ops <ops@fvpn.net>
+Installed-Size: 1335
+Pre-Depends: adduser
+Depends: nftables, ca-certificates
+Homepage: https://fvpn.net
+Description: ForestVPN access relay (HTTPS CONNECT front door).
+ Accepts one CONNECT line, checks host:port against a static allow-list, dials
+ the upstream and pumps bytes. It terminates no TLS and parses no HTTP after
+ the CONNECT, so a client's session to the control plane stays end-to-end
+ encrypted through it.
+Filename: pool/main/forestvpn-relay_0.3.7+sni1.git7d9655b0_amd64.deb
+Size: 769106
+MD5sum: a4e4b91e4e0fc1e8611b43d7f57bf4ee
+SHA1: 0be33712b70086954715b8b4284623db846c1693
+SHA256: f74c07ed6048c09ae28f7f71c6811764ea9294f8a04a45ad2190105adde1b7cc
+
+Package: forestvpn-relay
+Version: 0.3.8.1+git47bf860f1
+Section: net
+Priority: optional
+Architecture: amd64
+Maintainer: ForestVPN Ops <ops@fvpn.net>
+Installed-Size: 1336
+Pre-Depends: adduser
+Depends: nftables, ca-certificates
+Homepage: https://fvpn.net
+Description: ForestVPN access relay (HTTPS CONNECT front door).
+ Accepts one CONNECT line, checks host:port against a static allow-list, dials
+ the upstream and pumps bytes. It terminates no TLS and parses no HTTP after
+ the CONNECT, so a client's session to the control plane stays end-to-end
+ encrypted through it.
+Filename: pool/main/forestvpn-relay_0.3.8.1+git47bf860f1_amd64.deb
+Size: 769516
+MD5sum: be39b78b9d931737ae8931f4e948f596
+SHA1: 78b38b174c89d5d86ba4697bf8d85a607e8e0d88
+SHA256: 57f326d5acff34ea39eacede60568dd3e8c8d7306dcdb32588dd9480423711c2
+
+Package: forestvpn-relay
+Version: 0.3.8.2+git9ec64ad0b
+Section: net
+Priority: optional
+Architecture: amd64
+Maintainer: ForestVPN Ops <ops@fvpn.net>
+Installed-Size: 1336
+Pre-Depends: adduser
+Depends: nftables, ca-certificates
+Homepage: https://fvpn.net
+Description: ForestVPN access relay (HTTPS CONNECT front door).
+ Accepts one CONNECT line, checks host:port against a static allow-list, dials
+ the upstream and pumps bytes. It terminates no TLS and parses no HTTP after
+ the CONNECT, so a client's session to the control plane stays end-to-end
+ encrypted through it.
+Filename: pool/main/forestvpn-relay_0.3.8.2+git9ec64ad0b_amd64.deb
+Size: 769518
+MD5sum: 6344728ae56136b5fb0d37be717d4913
+SHA1: e4c29b328da60d72502dfb01592c8f0da7df2fe4
+SHA256: 578e55f2101f1e61c58ab3e468172408c21ef8cd4f6f25dd56182b068f268693
+
+Package: forestvpn-relay
+Version: 0.3.8.3+git7786833
+Section: net
+Priority: optional
+Architecture: amd64
+Maintainer: ForestVPN Ops <ops@fvpn.net>
+Installed-Size: 1336
+Pre-Depends: adduser
+Depends: nftables, ca-certificates
+Homepage: https://fvpn.net
+Description: ForestVPN access relay (HTTPS CONNECT front door).
+ Accepts one CONNECT line, checks host:port against a static allow-list, dials
+ the upstream and pumps bytes. It terminates no TLS and parses no HTTP after
+ the CONNECT, so a client's session to the control plane stays end-to-end
+ encrypted through it.
+Filename: pool/main/forestvpn-relay_0.3.8.3+git7786833_amd64.deb
+Size: 769516
+MD5sum: 630d52561f03f9131602ff9c0cfb1a24
+SHA1: 483fca494d2aca24126ccbd7995a12a392254b7b
+SHA256: a172d41e8dd3c7e2c1cc74f933d37e5d7c0ad1f45aaff4322f00a0d9bf2428ed
+
+Package: forestvpn-relay
+Version: 0.3.8.4+git340d47a
+Section: net
+Priority: optional
+Architecture: amd64
+Maintainer: ForestVPN Ops <ops@fvpn.net>
+Installed-Size: 1336
+Pre-Depends: adduser
+Depends: nftables, ca-certificates
+Homepage: https://fvpn.net
+Description: ForestVPN access relay (HTTPS CONNECT front door).
+ Accepts one CONNECT line, checks host:port against a static allow-list, dials
+ the upstream and pumps bytes. It terminates no TLS and parses no HTTP after
+ the CONNECT, so a client's session to the control plane stays end-to-end
+ encrypted through it.
+Filename: pool/main/forestvpn-relay_0.3.8.4+git340d47a_amd64.deb
+Size: 769516
+MD5sum: 3add35a28a4581cefc5f8c86e2dead79
+SHA1: e95a56b752ecb6904c85d36fce482659df3d36fd
+SHA256: fbebcaa7eff136189f9c06e907366f18e263914a7dcada7bc69231228fcb2417
+
+Package: forestvpn-relay
+Version: 0.3.9+ws1.gitf211bbfb70
+Section: net
+Priority: optional
+Architecture: amd64
+Maintainer: ForestVPN Ops <ops@fvpn.net>
+Installed-Size: 1417
+Pre-Depends: adduser
+Depends: nftables, ca-certificates
+Homepage: https://fvpn.net
+Description: ForestVPN access relay (HTTPS CONNECT front door).
+ Accepts one CONNECT line, checks host:port against a static allow-list, dials
+ the upstream and pumps bytes. It terminates no TLS and parses no HTTP after
+ the CONNECT, so a client's session to the control plane stays end-to-end
+ encrypted through it.
+Filename: pool/main/forestvpn-relay_0.3.9+ws1.gitf211bbfb70_amd64.deb
+Size: 809452
+MD5sum: fd247705e096cb5b802f4a7ec2827514
+SHA1: 4d70453caeb78e99a9b7cc3259a26f86805b2f60
+SHA256: 1d68dd95592d3916bb5e84c7bcd3cb2269026af0483f6f522772fc94404c360b
+
+Package: forestvpn-relay
+Version: 0.3.9+ws2.git553fa098b6
+Section: net
+Priority: optional
+Architecture: amd64
+Maintainer: ForestVPN Ops <ops@fvpn.net>
+Installed-Size: 1425
+Pre-Depends: adduser
+Depends: nftables, ca-certificates
+Homepage: https://fvpn.net
+Description: ForestVPN access relay (HTTPS CONNECT front door).
+ Accepts one CONNECT line, checks host:port against a static allow-list, dials
+ the upstream and pumps bytes. It terminates no TLS and parses no HTTP after
+ the CONNECT, so a client's session to the control plane stays end-to-end
+ encrypted through it.
+Filename: pool/main/forestvpn-relay_0.3.9+ws2.git553fa098b6_amd64.deb
+Size: 813564
+MD5sum: 37f62997e70476f79376a7c3ede3244b
+SHA1: 3b3b796e5c3e6fc3c6a6e45f664f5e9b13b7d5c8
+SHA256: 8f596a023cf59ef3fe1d09cf7703759db2f97495d019c5ef6a104507ff1a174c
+
+Package: forestvpn-transit
+Version: 0.3.10+git80b046de6e
+Section: net
+Priority: optional
+Architecture: amd64
+Maintainer: ForestVPN Ops <ops@fvpn.net>
+Installed-Size: 11
+Depends: forestvpn-exitd, nftables, conntrack
+Conflicts: forestvpn-quantum
+Homepage: https://fvpn.net
+Description: ForestVPN transit-hop role (ADR 0016 phase 2).
+ DNATs one UDP port per live session to the exit it belongs to, and
+ masquerades the reply leg back. Terminates no Noise session, holds no key,
+ runs no quantum. forestvpn-exitd (role: transit) is the sole writer of the
+ nft map this ships empty.
+Filename: pool/main/forestvpn-transit_0.3.10+git80b046de6e_amd64.deb
+Size: 6434
+MD5sum: 9dbd7c56cef3a08e637357a3fdaf3736
+SHA1: 2efa5866e30fecd095be9032caad5d7ba5fd8a84
+SHA256: 87e807b821d82d032bb0e10c7011ea72c527bbc28241470ccf5b01d0b2c561fc
+
+Package: forestvpn-transit
+Version: 0.3.10+git84539fa8a9
+Section: net
+Priority: optional
+Architecture: amd64
+Maintainer: ForestVPN Ops <ops@fvpn.net>
+Installed-Size: 8
+Depends: forestvpn-exitd, nftables, conntrack
+Conflicts: forestvpn-quantum
+Homepage: https://fvpn.net
+Description: ForestVPN transit-hop role (ADR 0016 phase 2).
+ DNATs one UDP port per live session to the exit it belongs to, and
+ masquerades the reply leg back. Terminates no Noise session, holds no key,
+ runs no quantum. forestvpn-exitd (role: transit) is the sole writer of the
+ nft map this ships empty.
+Filename: pool/main/forestvpn-transit_0.3.10+git84539fa8a9_amd64.deb
+Size: 5456
+MD5sum: 33ce7be61c99871a26d341f509adb907
+SHA1: a5402b4e563fba02a4f0e413a871b07bb0a521b6
+SHA256: 1af756c2ddb2d360ab45435e9488df7634353dd8f31b9ea2eef78f1bfdb0671a
+
+Package: forestvpn-transit
+Version: 0.3.7+git26f064b.750f94f
+Section: net
+Priority: optional
+Architecture: amd64
+Maintainer: ForestVPN Ops <ops@fvpn.net>
+Installed-Size: 8
+Depends: forestvpn-exitd, nftables, conntrack
+Conflicts: forestvpn-quantum
+Homepage: https://fvpn.net
+Description: ForestVPN transit-hop role (ADR 0016 phase 2).
+ DNATs one UDP port per live session to the exit it belongs to, and
+ masquerades the reply leg back. Terminates no Noise session, holds no key,
+ runs no quantum. forestvpn-exitd (role: transit) is the sole writer of the
+ nft map this ships empty.
+Filename: pool/main/forestvpn-transit_0.3.7+git26f064b.750f94f_amd64.deb
+Size: 5400
+MD5sum: 5964084547d30916ea6df760050d7e13
+SHA1: 25f0acb41b6bc00f52a6164532426985d2709d2c
+SHA256: f110769fa4fb7abfd50ed28e0f2711de2997899c182497db83457a6f70e23d5e
+
+Package: forestvpn-transit
+Version: 0.3.7+git4b8f0bd97
+Section: net
+Priority: optional
+Architecture: amd64
+Maintainer: ForestVPN Ops <ops@fvpn.net>
+Installed-Size: 8
+Depends: forestvpn-exitd, nftables, conntrack
+Conflicts: forestvpn-quantum
+Homepage: https://fvpn.net
+Description: ForestVPN transit-hop role (ADR 0016 phase 2).
+ DNATs one UDP port per live session to the exit it belongs to, and
+ masquerades the reply leg back. Terminates no Noise session, holds no key,
+ runs no quantum. forestvpn-exitd (role: transit) is the sole writer of the
+ nft map this ships empty.
+Filename: pool/main/forestvpn-transit_0.3.7+git4b8f0bd97_amd64.deb
+Size: 5398
+MD5sum: 31508a002cffba73a17966e371a352a4
+SHA1: fcb4317884b87f111dd7ef5c33820e54e0517396
+SHA256: 8dfbb2141df90c95cf7e5edaf49c55447a9df6b192737d52763e842790e28858
+
+Package: forestvpn-transit
+Version: 0.3.7+git69afb40.f44a321
+Section: net
+Priority: optional
+Architecture: amd64
+Maintainer: ForestVPN Ops <ops@fvpn.net>
+Installed-Size: 8
+Depends: forestvpn-exitd, nftables, conntrack
+Conflicts: forestvpn-quantum
+Homepage: https://fvpn.net
+Description: ForestVPN transit-hop role (ADR 0016 phase 2).
+ DNATs one UDP port per live session to the exit it belongs to, and
+ masquerades the reply leg back. Terminates no Noise session, holds no key,
+ runs no quantum. forestvpn-exitd (role: transit) is the sole writer of the
+ nft map this ships empty.
+Filename: pool/main/forestvpn-transit_0.3.7+git69afb40.f44a321_amd64.deb
+Size: 5400
+MD5sum: 7ab59083e279f038b5e1a3fda30116ac
+SHA1: bcdf61b517d3714a8e31888d9a520aeb575483a1
+SHA256: d7a685420961e4c2ad0d9cb47a894daa0c0d129c0abe6d6ce5ec046013d93682
+
+Package: forestvpn-transit
+Version: 0.3.7+git71e4c4f
+Section: net
+Priority: optional
+Architecture: amd64
+Maintainer: ForestVPN Ops <ops@fvpn.net>
+Installed-Size: 8
+Depends: forestvpn-exitd, nftables, conntrack
+Conflicts: forestvpn-quantum
+Homepage: https://fvpn.net
+Description: ForestVPN transit-hop role (ADR 0016 phase 2).
+ DNATs one UDP port per live session to the exit it belongs to, and
+ masquerades the reply leg back. Terminates no Noise session, holds no key,
+ runs no quantum. forestvpn-exitd (role: transit) is the sole writer of the
+ nft map this ships empty.
+Filename: pool/main/forestvpn-transit_0.3.7+git71e4c4f_amd64.deb
+Size: 5366
+MD5sum: 40f9635714b10ed3fa638b1105898ae8
+SHA1: b3d6bf7fdb43f11538bba19fcf72bdbd44b6e348
+SHA256: 74348f84db10e80389df3ad647ed4078897002f3b55998ca6e106edd5719bc28
+
+Package: forestvpn-transit
+Version: 0.3.7+git7d9655b.e6ce2df
+Section: net
+Priority: optional
+Architecture: amd64
+Maintainer: ForestVPN Ops <ops@fvpn.net>
+Installed-Size: 8
+Depends: forestvpn-exitd, nftables, conntrack
+Conflicts: forestvpn-quantum
+Homepage: https://fvpn.net
+Description: ForestVPN transit-hop role (ADR 0016 phase 2).
+ DNATs one UDP port per live session to the exit it belongs to, and
+ masquerades the reply leg back. Terminates no Noise session, holds no key,
+ runs no quantum. forestvpn-exitd (role: transit) is the sole writer of the
+ nft map this ships empty.
+Filename: pool/main/forestvpn-transit_0.3.7+git7d9655b.e6ce2df_amd64.deb
+Size: 5398
+MD5sum: d875487ddcc6fcd43c540a2a7d12d03b
+SHA1: 64621abad882d5534b231fa5df8c4699a26122af
+SHA256: f86ba19e3d458b1c914e7096644eb8e501931a778a11d2803e0b9741075c7f63
+
+Package: forestvpn-transit
+Version: 0.3.7+gitb5d604eda
+Section: net
+Priority: optional
+Architecture: amd64
+Maintainer: ForestVPN Ops <ops@fvpn.net>
+Installed-Size: 8
+Depends: forestvpn-exitd, nftables, conntrack
+Conflicts: forestvpn-quantum
+Homepage: https://fvpn.net
+Description: ForestVPN transit-hop role (ADR 0016 phase 2).
+ DNATs one UDP port per live session to the exit it belongs to, and
+ masquerades the reply leg back. Terminates no Noise session, holds no key,
+ runs no quantum. forestvpn-exitd (role: transit) is the sole writer of the
+ nft map this ships empty.
+Filename: pool/main/forestvpn-transit_0.3.7+gitb5d604eda_amd64.deb
+Size: 5398
+MD5sum: addc6670e3d1c27d26af1f5ddec8799c
+SHA1: 34e590156b71a749627d974fe3d07e6fc193ae5d
+SHA256: ee433c3c942b3991e40a1454bc93c46759e5eadb17022df10f161a409e00679b
+
+Package: forestvpn-transit
+Version: 0.3.7+gitf2d7621.96330bf
+Section: net
+Priority: optional
+Architecture: amd64
+Maintainer: ForestVPN Ops <ops@fvpn.net>
+Installed-Size: 8
+Depends: forestvpn-exitd, nftables, conntrack
+Conflicts: forestvpn-quantum
+Homepage: https://fvpn.net
+Description: ForestVPN transit-hop role (ADR 0016 phase 2).
+ DNATs one UDP port per live session to the exit it belongs to, and
+ masquerades the reply leg back. Terminates no Noise session, holds no key,
+ runs no quantum. forestvpn-exitd (role: transit) is the sole writer of the
+ nft map this ships empty.
+Filename: pool/main/forestvpn-transit_0.3.7+gitf2d7621.96330bf_amd64.deb
+Size: 5400
+MD5sum: e84c239447f2e486546de1b48ec0945c
+SHA1: 025514ddc74f66c0e5bc9cf2a56cd2c155430645
+SHA256: b13009a0ffe9d4acebb2e7583f3d873398b96a710d78ca783a770c3bd5c0c470
+
+Package: forestvpn-transit
+Version: 0.3.7+gitfe88c01
+Section: net
+Priority: optional
+Architecture: amd64
+Maintainer: ForestVPN Ops <ops@fvpn.net>
+Installed-Size: 8
+Depends: forestvpn-exitd, nftables, conntrack
+Conflicts: forestvpn-quantum
+Homepage: https://fvpn.net
+Description: ForestVPN transit-hop role (ADR 0016 phase 2).
+ DNATs one UDP port per live session to the exit it belongs to, and
+ masquerades the reply leg back. Terminates no Noise session, holds no key,
+ runs no quantum. forestvpn-exitd (role: transit) is the sole writer of the
+ nft map this ships empty.
+Filename: pool/main/forestvpn-transit_0.3.7+gitfe88c01_amd64.deb
+Size: 5392
+MD5sum: a8df60bba52d1b32a3aaa50fa0628ccd
+SHA1: 3dda3a4b1f3dbb4131ee14edb651e0757805c29c
+SHA256: 6c59cf9c3c71b238b2769592609e2f1c01e4edd52a0a7646c9a55bad90c34506
+
+Package: forestvpn-transit
+Version: 0.3.8.1+git47bf860f1
+Section: net
+Priority: optional
+Architecture: amd64
+Maintainer: ForestVPN Ops <ops@fvpn.net>
+Installed-Size: 8
+Depends: forestvpn-exitd, nftables, conntrack
+Conflicts: forestvpn-quantum
+Homepage: https://fvpn.net
+Description: ForestVPN transit-hop role (ADR 0016 phase 2).
+ DNATs one UDP port per live session to the exit it belongs to, and
+ masquerades the reply leg back. Terminates no Noise session, holds no key,
+ runs no quantum. forestvpn-exitd (role: transit) is the sole writer of the
+ nft map this ships empty.
+Filename: pool/main/forestvpn-transit_0.3.8.1+git47bf860f1_amd64.deb
+Size: 5458
+MD5sum: 9c2a4986d4c9c2be7cbec88569921144
+SHA1: 12dda935622c24eda29bfb38665935fcaab4d921
+SHA256: adda4167730b88d1fa858be805253e556f9f398eec37b8b5406d3832527f92b8
+
+Package: forestvpn-transit
+Version: 0.3.8.2+git9ec64ad0b
+Section: net
+Priority: optional
+Architecture: amd64
+Maintainer: ForestVPN Ops <ops@fvpn.net>
+Installed-Size: 8
+Depends: forestvpn-exitd, nftables, conntrack
+Conflicts: forestvpn-quantum
+Homepage: https://fvpn.net
+Description: ForestVPN transit-hop role (ADR 0016 phase 2).
+ DNATs one UDP port per live session to the exit it belongs to, and
+ masquerades the reply leg back. Terminates no Noise session, holds no key,
+ runs no quantum. forestvpn-exitd (role: transit) is the sole writer of the
+ nft map this ships empty.
+Filename: pool/main/forestvpn-transit_0.3.8.2+git9ec64ad0b_amd64.deb
+Size: 5460
+MD5sum: fb0c7179deac7a04f1ea68f2b6bb6d9b
+SHA1: 2e44c11af6bea6fc32b87d388e6cefc7739e492a
+SHA256: 17eab015b9936858d55a326430f13cf414d936b7800a94a2f1e8d0b2282028e4
+
+Package: forestvpn-transit
+Version: 0.3.8.3+git7786833
+Section: net
+Priority: optional
+Architecture: amd64
+Maintainer: ForestVPN Ops <ops@fvpn.net>
+Installed-Size: 8
+Depends: forestvpn-exitd, nftables, conntrack
+Conflicts: forestvpn-quantum
+Homepage: https://fvpn.net
+Description: ForestVPN transit-hop role (ADR 0016 phase 2).
+ DNATs one UDP port per live session to the exit it belongs to, and
+ masquerades the reply leg back. Terminates no Noise session, holds no key,
+ runs no quantum. forestvpn-exitd (role: transit) is the sole writer of the
+ nft map this ships empty.
+Filename: pool/main/forestvpn-transit_0.3.8.3+git7786833_amd64.deb
+Size: 5460
+MD5sum: 1aeaeecb8d456091ab81d1df6d2b0463
+SHA1: 365baf1b6a81c14afe9c3943742d370b77aa7dec
+SHA256: a76f136ce854c4975a2353ac8c32a5bee4cf73bb66e03db4f4b75b1ccabda34f
+
+Package: forestvpn-transit
+Version: 0.3.8.4+git340d47a
+Section: net
+Priority: optional
+Architecture: amd64
+Maintainer: ForestVPN Ops <ops@fvpn.net>
+Installed-Size: 8
+Depends: forestvpn-exitd, nftables, conntrack
+Conflicts: forestvpn-quantum
+Homepage: https://fvpn.net
+Description: ForestVPN transit-hop role (ADR 0016 phase 2).
+ DNATs one UDP port per live session to the exit it belongs to, and
+ masquerades the reply leg back. Terminates no Noise session, holds no key,
+ runs no quantum. forestvpn-exitd (role: transit) is the sole writer of the
+ nft map this ships empty.
+Filename: pool/main/forestvpn-transit_0.3.8.4+git340d47a_amd64.deb
+Size: 5460
+MD5sum: 715e40170a2d2e854d08c6cf85b1e4cc
+SHA1: f343c3117ec3b7810a4551ed3ca46307e0cd6f01
+SHA256: a4a3be5184edec91d00c0b04abfc96638cd7615a239212e80cfad3f92127aba5
+
+Package: forestvpn
+Version: 1.1.0-1
+Section: net
+Priority: optional
+Architecture: amd64
+Maintainer: ForestVPN Ops <ops@fvpn.net>
+Installed-Size: 14257
+Depends: libgtk-3-0t64 | libgtk-3-0, libgdk-pixbuf-2.0-0, libcairo2, libglib2.0-0t64 | libglib2.0-0, libdbus-1-3, libwebkit2gtk-4.1-0, libsoup-3.0-0, libjavascriptcoregtk-4.1-0, libgcc-s1, libc6 (>= 2.35), libayatana-appindicator3-1, glib-networking, xdg-utils, nftables, iproute2, polkitd | policykit-1, systemd
+Homepage: https://fvpn.net
+Description: ForestVPN desktop client.
+ Post-quantum WireGuard-compatible VPN with a kernel-state kill switch. The UI
+ and CLI are unprivileged; fvpn-service runs as root under systemd and owns
+ the tunnel, firewall, DNS and routes.
+Filename: pool/main/forestvpn_1.1.0-1_amd64.deb
+Size: 5910832
+MD5sum: f223421007de85dcd743e077838f53b2
+SHA1: ac4eaa0120f1f0b4f0be5d611724853d888086b6
+SHA256: cc469c67f672114c651f7bde3c817e06377eab05a92b4b7a91710494c78d20e5
+
+Package: forestvpn
+Version: 1.1.1-1
+Section: net
+Priority: optional
+Architecture: amd64
+Maintainer: ForestVPN Ops <ops@fvpn.net>
+Installed-Size: 14427
+Depends: libgtk-3-0t64 | libgtk-3-0, libgdk-pixbuf-2.0-0, libcairo2, libglib2.0-0t64 | libglib2.0-0, libdbus-1-3, libwebkit2gtk-4.1-0, libsoup-3.0-0, libjavascriptcoregtk-4.1-0, libgcc-s1, libc6 (>= 2.35), libayatana-appindicator3-1, glib-networking, xdg-utils, nftables, iproute2, polkitd | policykit-1, systemd
+Homepage: https://fvpn.net
+Description: ForestVPN desktop client.
+ Post-quantum WireGuard-compatible VPN with a kernel-state kill switch. The UI
+ and CLI are unprivileged; fvpn-service runs as root under systemd and owns
+ the tunnel, firewall, DNS and routes.
+Filename: pool/main/forestvpn_1.1.1-1_amd64.deb
+Size: 6008496
+MD5sum: c6c18b1f710bed77d95801f4e509db99
+SHA1: d42731ee459a2019bf33e5141877fe58f2e336ba
+SHA256: 60c03b7a62900b07adab8e46ba46d3131c37a21019a9209cb1f86de33e3b95d0
+
+Package: forestvpn
+Version: 1.1.10-1
+Section: net
+Priority: optional
+Architecture: amd64
+Maintainer: ForestVPN Ops <ops@fvpn.net>
+Installed-Size: 18070
+Depends: libgtk-3-0t64 | libgtk-3-0, libgdk-pixbuf-2.0-0, libcairo2, libglib2.0-0t64 | libglib2.0-0, libdbus-1-3, libwebkit2gtk-4.1-0, libsoup-3.0-0, libjavascriptcoregtk-4.1-0, libgcc-s1, libc6 (>= 2.35), libayatana-appindicator3-1, glib-networking, xdg-utils, nftables, iproute2, polkitd | policykit-1, systemd
+Suggests: gnome-shell-extension-appindicator
+Homepage: https://fvpn.net
+Description: ForestVPN desktop client.
+ Post-quantum WireGuard-compatible VPN with a kernel-state kill switch. The UI
+ and CLI are unprivileged; fvpn-service runs as root under systemd and owns
+ the tunnel, firewall, DNS and routes.
+Filename: pool/main/forestvpn_1.1.10-1_amd64.deb
+Size: 7803266
+MD5sum: 84fec0cf216cbd48565d505fa42d30d4
+SHA1: b827f5a421cc91606a2d20e8ffd635cfb9c52253
+SHA256: 35d91b56d206b8a145ee547c15c7dd26ff6936da43bf0b0a3969857feb5647bd
+
+Package: forestvpn
+Version: 1.1.11-1
+Section: net
+Priority: optional
+Architecture: amd64
+Maintainer: ForestVPN Ops <ops@fvpn.net>
+Installed-Size: 18170
+Depends: libgtk-3-0t64 | libgtk-3-0, libgdk-pixbuf-2.0-0, libcairo2, libglib2.0-0t64 | libglib2.0-0, libdbus-1-3, libwebkit2gtk-4.1-0, libsoup-3.0-0, libjavascriptcoregtk-4.1-0, libgcc-s1, libc6 (>= 2.35), libayatana-appindicator3-1, glib-networking, xdg-utils, nftables, iproute2, polkitd | policykit-1, systemd
+Suggests: gnome-shell-extension-appindicator
+Homepage: https://fvpn.net
+Description: ForestVPN desktop client.
+ Post-quantum WireGuard-compatible VPN with a kernel-state kill switch. The UI
+ and CLI are unprivileged; fvpn-service runs as root under systemd and owns
+ the tunnel, firewall, DNS and routes.
+Filename: pool/main/forestvpn_1.1.11-1_amd64.deb
+Size: 7855838
+MD5sum: 99dd2ef9ccd3783347097065301dbbbd
+SHA1: 12e666eef4ecfc2827c88c5e94cd40339b8b8be5
+SHA256: 3abd592f77ec0856fdac7d60a640e45075ec32608117e1294cd76b61d69f2809
+
+Package: forestvpn
+Version: 1.1.12-1
+Section: net
+Priority: optional
+Architecture: amd64
+Maintainer: ForestVPN Ops <ops@fvpn.net>
+Installed-Size: 18280
+Depends: libgtk-3-0t64 | libgtk-3-0, libgdk-pixbuf-2.0-0, libcairo2, libglib2.0-0t64 | libglib2.0-0, libdbus-1-3, libwebkit2gtk-4.1-0, libsoup-3.0-0, libjavascriptcoregtk-4.1-0, libgcc-s1, libc6 (>= 2.35), libayatana-appindicator3-1, glib-networking, xdg-utils, nftables, iproute2, polkitd | policykit-1, systemd
+Suggests: gnome-shell-extension-appindicator
+Homepage: https://fvpn.net
+Description: ForestVPN desktop client.
+ Post-quantum WireGuard-compatible VPN with a kernel-state kill switch. The UI
+ and CLI are unprivileged; fvpn-service runs as root under systemd and owns
+ the tunnel, firewall, DNS and routes.
+Filename: pool/main/forestvpn_1.1.12-1_amd64.deb
+Size: 7911456
+MD5sum: 1d34a7891366c87c6fc052615f471c1c
+SHA1: b951b4a7427782fbf60e13404182746d1ba48244
+SHA256: ae2e7e612a58237a87adfa3547b919f9e646665e5edc446fcf0d336b9f93d0a2
+
+Package: forestvpn
+Version: 1.1.14-1
+Section: net
+Priority: optional
+Architecture: amd64
+Maintainer: ForestVPN Ops <ops@fvpn.net>
+Installed-Size: 18493
+Depends: libgtk-3-0t64 | libgtk-3-0, libgdk-pixbuf-2.0-0, libcairo2, libglib2.0-0t64 | libglib2.0-0, libdbus-1-3, libwebkit2gtk-4.1-0, libsoup-3.0-0, libjavascriptcoregtk-4.1-0, libgcc-s1, libc6 (>= 2.35), libayatana-appindicator3-1, glib-networking, xdg-utils, nftables, iproute2, polkitd | policykit-1, systemd
+Suggests: gnome-shell-extension-appindicator
+Homepage: https://fvpn.net
+Description: ForestVPN desktop client.
+ Post-quantum WireGuard-compatible VPN with a kernel-state kill switch. The UI
+ and CLI are unprivileged; fvpn-service runs as root under systemd and owns
+ the tunnel, firewall, DNS and routes.
+Filename: pool/main/forestvpn_1.1.14-1_amd64.deb
+Size: 8036670
+MD5sum: a3ef40e57c0064f473871fa1cda33d60
+SHA1: 02166820f3f5bcbe63ecc647a65d374093f51f32
+SHA256: 560a629e946072bf66529d6d08931752221afb27cd4b93c4002d9fa93516625c
+
+Package: forestvpn
+Version: 1.1.15-1
+Section: net
+Priority: optional
+Architecture: amd64
+Maintainer: ForestVPN Ops <ops@fvpn.net>
+Installed-Size: 18542
+Depends: libgtk-3-0t64 | libgtk-3-0, libgdk-pixbuf-2.0-0, libcairo2, libglib2.0-0t64 | libglib2.0-0, libdbus-1-3, libwebkit2gtk-4.1-0, libsoup-3.0-0, libjavascriptcoregtk-4.1-0, libgcc-s1, libc6 (>= 2.35), libayatana-appindicator3-1, glib-networking, xdg-utils, nftables, iproute2, polkitd | policykit-1, systemd
+Suggests: gnome-shell-extension-appindicator
+Homepage: https://fvpn.net
+Description: ForestVPN desktop client.
+ Post-quantum WireGuard-compatible VPN with a kernel-state kill switch. The UI
+ and CLI are unprivileged; fvpn-service runs as root under systemd and owns
+ the tunnel, firewall, DNS and routes.
+Filename: pool/main/forestvpn_1.1.15-1_amd64.deb
+Size: 8061004
+MD5sum: dc59f1a4aefb5ec5261bc2bd5100bfae
+SHA1: 53551f7bd3217c8e9992260156c1b8489b380372
+SHA256: 23fc9775b4dff070c9eecb2b6891c9a0caf968f99d7b1749d003847da8a44e68
+
+Package: forestvpn
+Version: 1.1.16-1
+Section: net
+Priority: optional
+Architecture: amd64
+Maintainer: ForestVPN Ops <ops@fvpn.net>
+Installed-Size: 18693
+Depends: libgtk-3-0t64 | libgtk-3-0, libgdk-pixbuf-2.0-0, libcairo2, libglib2.0-0t64 | libglib2.0-0, libdbus-1-3, libwebkit2gtk-4.1-0, libsoup-3.0-0, libjavascriptcoregtk-4.1-0, libgcc-s1, libc6 (>= 2.35), libayatana-appindicator3-1, glib-networking, xdg-utils, nftables, iproute2, polkitd | policykit-1, systemd
+Suggests: gnome-shell-extension-appindicator
+Homepage: https://fvpn.net
+Description: ForestVPN desktop client.
+ Post-quantum WireGuard-compatible VPN with a kernel-state kill switch. The UI
+ and CLI are unprivileged; fvpn-service runs as root under systemd and owns
+ the tunnel, firewall, DNS and routes.
+Filename: pool/main/forestvpn_1.1.16-1_amd64.deb
+Size: 8136934
+MD5sum: 7d6c94bdd369be646879ec97bef9e5ee
+SHA1: 44792ce77de5b1ae18676a7d8d5b82a7940b7a59
+SHA256: f113553600375ffee795cd21a6cc56f958e22a3eb09577707b8ba65d8bab4325
+
+Package: forestvpn
+Version: 1.1.17-1
+Section: net
+Priority: optional
+Architecture: amd64
+Maintainer: ForestVPN Ops <ops@fvpn.net>
+Installed-Size: 19030
+Depends: libgtk-3-0t64 | libgtk-3-0, libgdk-pixbuf-2.0-0, libcairo2, libglib2.0-0t64 | libglib2.0-0, libdbus-1-3, libwebkit2gtk-4.1-0, libsoup-3.0-0, libjavascriptcoregtk-4.1-0, libgcc-s1, libc6 (>= 2.35), libayatana-appindicator3-1, glib-networking, xdg-utils, nftables, iproute2, polkitd | policykit-1, systemd
+Suggests: gnome-shell-extension-appindicator
+Homepage: https://fvpn.net
+Description: ForestVPN desktop client.
+ Post-quantum WireGuard-compatible VPN with a kernel-state kill switch. The UI
+ and CLI are unprivileged; fvpn-service runs as root under systemd and owns
+ the tunnel, firewall, DNS and routes.
+Filename: pool/main/forestvpn_1.1.17-1_amd64.deb
+Size: 8329136
+MD5sum: 4518ee59681553d3fdd813c9798a62f6
+SHA1: 5dacaccc72b9ab10199131943952904c9dca1a27
+SHA256: 3668c0c3e23a23c66372fa07d7d3f354b4a64bbdbd4892981bf6b71cae5ae1b9
+
+Package: forestvpn
+Version: 1.1.2-1
+Section: net
+Priority: optional
+Architecture: amd64
+Maintainer: ForestVPN Ops <ops@fvpn.net>
+Installed-Size: 14437
+Depends: libgtk-3-0t64 | libgtk-3-0, libgdk-pixbuf-2.0-0, libcairo2, libglib2.0-0t64 | libglib2.0-0, libdbus-1-3, libwebkit2gtk-4.1-0, libsoup-3.0-0, libjavascriptcoregtk-4.1-0, libgcc-s1, libc6 (>= 2.35), libayatana-appindicator3-1, glib-networking, xdg-utils, nftables, iproute2, polkitd | policykit-1, systemd
+Homepage: https://fvpn.net
+Description: ForestVPN desktop client.
+ Post-quantum WireGuard-compatible VPN with a kernel-state kill switch. The UI
+ and CLI are unprivileged; fvpn-service runs as root under systemd and owns
+ the tunnel, firewall, DNS and routes.
+Filename: pool/main/forestvpn_1.1.2-1_amd64.deb
+Size: 6015990
+MD5sum: 5397b387dd407e594b05be3cbe20a1e5
+SHA1: 333675609fd5ed7658096a5de5a478dc0a38b314
+SHA256: e50285eb651a65046e1d0fbbc5e43f0d79fc83dbd9887a2f98210b88b88c0259
+
+Package: forestvpn
+Version: 1.1.3-1
+Section: net
+Priority: optional
+Architecture: amd64
+Maintainer: ForestVPN Ops <ops@fvpn.net>
+Installed-Size: 14439
+Depends: libgtk-3-0t64 | libgtk-3-0, libgdk-pixbuf-2.0-0, libcairo2, libglib2.0-0t64 | libglib2.0-0, libdbus-1-3, libwebkit2gtk-4.1-0, libsoup-3.0-0, libjavascriptcoregtk-4.1-0, libgcc-s1, libc6 (>= 2.35), libayatana-appindicator3-1, glib-networking, xdg-utils, nftables, iproute2, polkitd | policykit-1, systemd
+Homepage: https://fvpn.net
+Description: ForestVPN desktop client.
+ Post-quantum WireGuard-compatible VPN with a kernel-state kill switch. The UI
+ and CLI are unprivileged; fvpn-service runs as root under systemd and owns
+ the tunnel, firewall, DNS and routes.
+Filename: pool/main/forestvpn_1.1.3-1_amd64.deb
+Size: 6018744
+MD5sum: 07971f0e47ef3a53fb7ab0748f8a2d3b
+SHA1: eea25e789ebd2f81a4a03f0690c9236039b7cc1e
+SHA256: 9a37d760cf23153ad83c62121c6685727ac703a2e57108050f81a62b1453f627
+
+Package: forestvpn
+Version: 1.1.4-1
+Section: net
+Priority: optional
+Architecture: amd64
+Maintainer: ForestVPN Ops <ops@fvpn.net>
+Installed-Size: 15662
+Depends: libgtk-3-0t64 | libgtk-3-0, libgdk-pixbuf-2.0-0, libcairo2, libglib2.0-0t64 | libglib2.0-0, libdbus-1-3, libwebkit2gtk-4.1-0, libsoup-3.0-0, libjavascriptcoregtk-4.1-0, libgcc-s1, libc6 (>= 2.35), libayatana-appindicator3-1, glib-networking, xdg-utils, nftables, iproute2, polkitd | policykit-1, systemd
+Homepage: https://fvpn.net
+Description: ForestVPN desktop client.
+ Post-quantum WireGuard-compatible VPN with a kernel-state kill switch. The UI
+ and CLI are unprivileged; fvpn-service runs as root under systemd and owns
+ the tunnel, firewall, DNS and routes.
+Filename: pool/main/forestvpn_1.1.4-1_amd64.deb
+Size: 6600358
+MD5sum: 71196aac495bc7143d79f21d1cc90adb
+SHA1: 6a15f4863e4a27500d16426cbe9359b54c245db7
+SHA256: e33ac7dd48cc82695a7264cfb737da9bf9f422d3ab666333ea83c21947f5f03c
+
+Package: forestvpn
+Version: 1.1.6-1
+Section: net
+Priority: optional
+Architecture: amd64
+Maintainer: ForestVPN Ops <ops@fvpn.net>
+Installed-Size: 15985
+Depends: libgtk-3-0t64 | libgtk-3-0, libgdk-pixbuf-2.0-0, libcairo2, libglib2.0-0t64 | libglib2.0-0, libdbus-1-3, libwebkit2gtk-4.1-0, libsoup-3.0-0, libjavascriptcoregtk-4.1-0, libgcc-s1, libc6 (>= 2.35), libayatana-appindicator3-1, glib-networking, xdg-utils, nftables, iproute2, polkitd | policykit-1, systemd
+Homepage: https://fvpn.net
+Description: ForestVPN desktop client.
+ Post-quantum WireGuard-compatible VPN with a kernel-state kill switch. The UI
+ and CLI are unprivileged; fvpn-service runs as root under systemd and owns
+ the tunnel, firewall, DNS and routes.
+Filename: pool/main/forestvpn_1.1.6-1_amd64.deb
+Size: 6770022
+MD5sum: 2051f1d21f45f80651be54a35629e216
+SHA1: 63acf1dde3b628345eaf55a883ed32ed4435afb0
+SHA256: 0b1c1e26bb8298c8f3fb708459849ccb874f965105da834e1c1f0616a0666add
+
+Package: forestvpn
+Version: 1.1.9-1
+Section: net
+Priority: optional
+Architecture: amd64
+Maintainer: ForestVPN Ops <ops@fvpn.net>
+Installed-Size: 18065
+Depends: libgtk-3-0t64 | libgtk-3-0, libgdk-pixbuf-2.0-0, libcairo2, libglib2.0-0t64 | libglib2.0-0, libdbus-1-3, libwebkit2gtk-4.1-0, libsoup-3.0-0, libjavascriptcoregtk-4.1-0, libgcc-s1, libc6 (>= 2.35), libayatana-appindicator3-1, glib-networking, xdg-utils, nftables, iproute2, polkitd | policykit-1, systemd
+Suggests: gnome-shell-extension-appindicator
+Homepage: https://fvpn.net
+Description: ForestVPN desktop client.
+ Post-quantum WireGuard-compatible VPN with a kernel-state kill switch. The UI
+ and CLI are unprivileged; fvpn-service runs as root under systemd and owns
+ the tunnel, firewall, DNS and routes.
+Filename: pool/main/forestvpn_1.1.9-1_amd64.deb
+Size: 7801298
+MD5sum: 838b2b1ec91f777536f8f770d079f821
+SHA1: 506b6c1a185e09678bf4b0776cece5de7a0b1320
+SHA256: fc5af7c7037d9c81ba71f792172a9eec312eda145ac7e9898adbbfaf49721b6d
