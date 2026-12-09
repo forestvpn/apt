@@ -1,0 +1,24 @@
+Origin: ForestVPN
+Label: ForestVPN
+Suite: stable
+Codename: stable
+Date: Wed, 09 Dec 2026 16:02:31 +0000
+Architectures: amd64 arm64
+Components: main
+Acquire-By-Hash: yes
+Description: ForestVPN node packages
+MD5Sum:
+ cfb94612720603468bf7a10b542e888f           152652 main/binary-amd64/Packages
+ ee65bfcf2155c6443fbf9df16e0e2f6c            22015 main/binary-amd64/Packages.gz
+ c0d4a58c5bbe16f1e33c0738583555cc            29610 main/binary-arm64/Packages
+ a981e4a2328edb66ac4750c4d8f3f6ee             4323 main/binary-arm64/Packages.gz
+SHA1:
+ 3e20746649204fcdc9834490676861a98e9ce60e           152652 main/binary-amd64/Packages
+ 807ab6020f2aa079f00b28ac04b44770e3a001c5            22015 main/binary-amd64/Packages.gz
+ a408cbe673b85c00fefcabc6f779818c71f9b3b8            29610 main/binary-arm64/Packages
+ 6a38b14fa2ed2096ce8448303e37b42f286e833a             4323 main/binary-arm64/Packages.gz
+SHA256:
+ 199809f959dccd1010574ab89465f6e9f9fd6ea1337656138200b75bcb572786           152652 main/binary-amd64/Packages
+ 4a39fb9465ad96a0b067c5d6e8b79d6427d414f0418d9662a1cda185ff302033            22015 main/binary-amd64/Packages.gz
+ 89d502bee98b21142719156ae5c184d616ab5f5f22e85649a727c382e9883d04            29610 main/binary-arm64/Packages
+ 172e9977915e86c04420904fd53678a3909c39b6918ee6a5afc45f990c5c77a3             4323 main/binary-arm64/Packages.gz
