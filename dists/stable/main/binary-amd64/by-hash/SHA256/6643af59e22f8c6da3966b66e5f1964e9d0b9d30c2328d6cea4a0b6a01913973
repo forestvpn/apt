@@ -1,0 +1,59 @@
+Package: forestvpn-exitd
+Version: 0.3.6+git8c7a1d8.2
+Section: net
+Priority: optional
+Architecture: amd64
+Maintainer: ForestVPN Ops <ops@fvpn.net>
+Installed-Size: 2443
+Depends: forestvpn-quantum, ca-certificates
+Homepage: https://fvpn.net
+Description: ForestVPN exit-node agent (exitd).
+ Polls the control plane for desired state, diffs it against what the quantum
+ tunnel holds, and converges: peers in and out one at a time over the UAPI,
+ counters read before removal, quotas enforced locally. No inbound port.
+Filename: pool/main/forestvpn-exitd_0.3.6+git8c7a1d8.2_amd64.deb
+Size: 1370006
+MD5sum: c013742408110af218aaf3f6edc4b7f6
+SHA1: 6458dee9e8e60a1c53fdf0f7050075a2440adf6d
+SHA256: c39de1caf9757708ba4e06f254bccf3e52c7a2ad7b88981a95d49cdf885989c5
+
+Package: forestvpn-quantum
+Version: 0.3.6+git8c7a1d8.2
+Section: net
+Priority: optional
+Architecture: amd64
+Maintainer: ForestVPN Ops <ops@fvpn.net>
+Installed-Size: 1400
+Depends: nftables, iproute2
+Recommends: wireguard-tools
+Homepage: https://fvpn.net
+Description: ForestVPN quantum tunnel daemon (fv).
+ A WireGuard-compatible userspace datapath with post-quantum PSK negotiation,
+ obfuscated transports, port rotation and multihop chaining. Speaks WireGuard's
+ config format and control protocol, so wg-quick habits carry over.
+Filename: pool/main/forestvpn-quantum_0.3.6+git8c7a1d8.2_amd64.deb
+Size: 739634
+MD5sum: 8fd4a4184e46a9f8aacf7e8edcb18605
+SHA1: 05f089ae1d6ea495570dd049b13bd115f30f47d4
+SHA256: 227d81ad7e05dee4fa05dc12c4a5a501f673531ec1e6da0e660ba363de13a24b
+
+Package: forestvpn-relay
+Version: 0.3.6+git8c7a1d8.2
+Section: net
+Priority: optional
+Architecture: amd64
+Maintainer: ForestVPN Ops <ops@fvpn.net>
+Installed-Size: 1331
+Pre-Depends: adduser
+Depends: nftables, ca-certificates
+Homepage: https://fvpn.net
+Description: ForestVPN access relay (HTTPS CONNECT front door).
+ Accepts one CONNECT line, checks host:port against a static allow-list, dials
+ the upstream and pumps bytes. It terminates no TLS and parses no HTTP after
+ the CONNECT, so a client's session to the control plane stays end-to-end
+ encrypted through it.
+Filename: pool/main/forestvpn-relay_0.3.6+git8c7a1d8.2_amd64.deb
+Size: 767052
+MD5sum: 5ee18847c23e27828fc4e10e6180f3e6
+SHA1: ec973294d46afad3cd3c6192618360154628e63a
+SHA256: 393e9f07c3e3cbdef3dedbdfc049fa67ca3c654a5a628e43caeed0f57eec1e66
