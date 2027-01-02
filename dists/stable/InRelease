@@ -1,0 +1,41 @@
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA512
+
+Origin: ForestVPN
+Label: ForestVPN
+Suite: stable
+Codename: stable
+Date: Sat, 02 Jan 2027 11:58:51 +0000
+Architectures: amd64 arm64 armhf
+Components: main
+Acquire-By-Hash: yes
+Description: ForestVPN node packages
+MD5Sum:
+ 1e8094360f3127576370fade335e5ac8           194845 main/binary-amd64/Packages
+ 4c60610fe488363f19db684d81fa87d5            27478 main/binary-amd64/Packages.gz
+ 5e10dc22741f73d9c9bd170fd6d910cb            53759 main/binary-arm64/Packages
+ 83e53f24010b89020f49705b2e7e32aa             8402 main/binary-arm64/Packages.gz
+ 607dace6e5c7acac563cee4e6cf84840             4892 main/binary-armhf/Packages
+ 4389bf07381f77fb483189dae0fa8106             1371 main/binary-armhf/Packages.gz
+SHA1:
+ 261619639eb3a924beee73425975dcd242a53205           194845 main/binary-amd64/Packages
+ 851a6c4671b2e5732b0abe252ddd9cbd0fb4be25            27478 main/binary-amd64/Packages.gz
+ 0c00481d540cd736c31b35093e90df9bce6d42ba            53759 main/binary-arm64/Packages
+ df738c7c15f66388846f96670f3dd51281584c15             8402 main/binary-arm64/Packages.gz
+ 25d5cf5ce63a86605dbd40b00bcc4467e7db04f7             4892 main/binary-armhf/Packages
+ 069cfe8005c96a17068d804d26572aebb1d2ff86             1371 main/binary-armhf/Packages.gz
+SHA256:
+ ab784e020b5e8ba1117c4ca1d0cb9908e0c446ccb07688dd247831b8a8f1be38           194845 main/binary-amd64/Packages
+ 2073e2d030e84660bddc88f72d5d82cb16ed206dc7376a818eb6afcc2acb519d            27478 main/binary-amd64/Packages.gz
+ 3f0dbbe000adaad104fd7dcc63fbef14c99482e8a2f659504fbefd5026f897eb            53759 main/binary-arm64/Packages
+ 03d2b0d2051a6fe0dfca23c257609feda3fbcc8a1ad29e3e0ef5d6932ef551f7             8402 main/binary-arm64/Packages.gz
+ f392403bb09e3e9680b7cef38d2a11d1fa6a28dc34c9e105f344a1a1607e159f             4892 main/binary-armhf/Packages
+ fcd78d30b28afcfdd00477c14362e099568ae95530692130f273b54b2f2872e3             1371 main/binary-armhf/Packages.gz
+-----BEGIN PGP SIGNATURE-----
+
+iJEEARYKADkWIQSCbP/ttwzoHiQ5kiOp1834QPanHAUCazjmexsUgAAAAAAEAA5t
+YW51MiwyLjUrMS4xMiwwLDMACgkQqdfN+ED2pxwPGQD/RT+uPRIlzp5QaeuF0tn/
+G4Uj/Kh/jzCO4AimL5hcoToBAOfWlVWws9hzWDn+BhYGkG5MmMacGi55g3JJIRnV
+M80O
+=KQRq
+-----END PGP SIGNATURE-----

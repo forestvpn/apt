@@ -1,0 +1,39 @@
+Package: forestvpn-bridge
+Version: 0.36.0
+Section: net
+Priority: optional
+Architecture: armhf
+Maintainer: ForestVPN Ops <ops@fvpn.net>
+Installed-Size: 12310
+Conflicts: forestvpn-quantum
+Homepage: https://fvpn.net
+Description: ForestVPN bridge: a forwarder you run for your own ForestVPN devices.
+ It relays encrypted tunnel datagrams to ForestVPN exits and carries no traffic to the open internet.
+ Installed by the one-line installer the ForestVPN app shows; updates arrive through apt or dnf.
+Filename: pool/main/forestvpn-bridge_0.36.0_armhf.deb
+Size: 5665062
+MD5sum: 907716646353448fdcf0d4cd4c7dd7db
+SHA1: eb822f307bc8c822121bb1a7cf716748f5aaac4b
+SHA256: 3de828c4cab50e58e22161435c88d71190081ef7abaa918f276edfbc0a43de50
+
+Package: forestvpn-quantum
+Version: 0.36.0
+Section: net
+Priority: optional
+Architecture: armhf
+Maintainer: ForestVPN Ops <ops@fvpn.net>
+Installed-Size: 12340
+Depends: nftables, iproute2
+Recommends: wireguard-tools
+Homepage: https://fvpn.net
+Description: ForestVPN quantum tunnel daemon and CLI (fv).
+ A WireGuard-compatible userspace datapath with handshake and keepalive padding,
+ negotiated data obfuscation, roaming and chain forwarding. Speaks WireGuard's
+ config format and control protocol, so wg-quick habits carry over. Also ships
+ `fv up`, the account-managed client (registration, pairing, tickets, /v1/connect,
+ the ADR 0086 CDN-fallback carrier for Pro/Premium).
+Filename: pool/main/forestvpn-quantum_0.36.0_armhf.deb
+Size: 5682940
+MD5sum: 714ce82d7e9b8f891ac7d852038f46c3
+SHA1: 3b3808f972a89dfef327d0b7c401d6c2ee11c366
+SHA256: 43a626f00f8a87cd81a1e5da512e5fbe2dc2ea8101c5f05fca71484040e1d511

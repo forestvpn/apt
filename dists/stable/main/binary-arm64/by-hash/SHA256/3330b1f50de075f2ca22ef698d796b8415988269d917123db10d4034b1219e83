@@ -1,0 +1,569 @@
+Package: forestvpn-bridge
+Version: 0.17.0
+Section: net
+Priority: optional
+Architecture: arm64
+Maintainer: ForestVPN Ops <ops@fvpn.net>
+Installed-Size: 8335
+Conflicts: forestvpn-quantum
+Homepage: https://fvpn.net
+Description: ForestVPN bridge: a forwarder you run for your own ForestVPN devices.
+ It relays encrypted tunnel datagrams to ForestVPN exits and carries no traffic to the open internet.
+ Installed by the one-line installer the ForestVPN app shows; updates arrive through apt or dnf.
+Filename: pool/main/forestvpn-bridge_0.17.0_arm64.deb
+Size: 4543828
+MD5sum: 8dde8f4fdc2f05dcc8240953dc3aa897
+SHA1: bc8e7a6509bda3b4789710de383499c622c5db3e
+SHA256: 2ca862a3c524b6e8050682f268bea90b7855214187af361eba7ad8ed461d241c
+
+Package: forestvpn-bridge
+Version: 0.20.0
+Section: net
+Priority: optional
+Architecture: arm64
+Maintainer: ForestVPN Ops <ops@fvpn.net>
+Installed-Size: 8400
+Conflicts: forestvpn-quantum
+Homepage: https://fvpn.net
+Description: ForestVPN bridge: a forwarder you run for your own ForestVPN devices.
+ It relays encrypted tunnel datagrams to ForestVPN exits and carries no traffic to the open internet.
+ Installed by the one-line installer the ForestVPN app shows; updates arrive through apt or dnf.
+Filename: pool/main/forestvpn-bridge_0.20.0_arm64.deb
+Size: 4576098
+MD5sum: 1e7565ff9893d76237626608e4e30865
+SHA1: 6e070d86d3b6b69977dffc3a238ddac416a2706e
+SHA256: d9ec464720a6dbc3513d3dd6f1d6bf5e326d8434a4f7b322938ca124f49630e1
+
+Package: forestvpn-bridge
+Version: 0.22.0
+Section: net
+Priority: optional
+Architecture: arm64
+Maintainer: ForestVPN Ops <ops@fvpn.net>
+Installed-Size: 8400
+Conflicts: forestvpn-quantum
+Homepage: https://fvpn.net
+Description: ForestVPN bridge: a forwarder you run for your own ForestVPN devices.
+ It relays encrypted tunnel datagrams to ForestVPN exits and carries no traffic to the open internet.
+ Installed by the one-line installer the ForestVPN app shows; updates arrive through apt or dnf.
+Filename: pool/main/forestvpn-bridge_0.22.0_arm64.deb
+Size: 4597278
+MD5sum: cc31e56aa87be7691f669769c9b40077
+SHA1: bbc4c52bac42e5f182cbd44c436eb5ffb8dbe809
+SHA256: 4752cead6acf324dc9d8c44b9c60503edda12e8e762f31c728bf920e501d9ffb
+
+Package: forestvpn
+Version: 1.1.0-1
+Section: net
+Priority: optional
+Architecture: arm64
+Maintainer: ForestVPN Ops <ops@fvpn.net>
+Installed-Size: 12700
+Depends: libgtk-3-0t64 | libgtk-3-0, libgdk-pixbuf-2.0-0, libcairo2, libglib2.0-0t64 | libglib2.0-0, libdbus-1-3, libwebkit2gtk-4.1-0, libsoup-3.0-0, libjavascriptcoregtk-4.1-0, libgcc-s1, libc6 (>= 2.35), libayatana-appindicator3-1, glib-networking, xdg-utils, nftables, iproute2, polkitd | policykit-1, systemd
+Homepage: https://fvpn.net
+Description: ForestVPN desktop client.
+ Post-quantum WireGuard-compatible VPN with a kernel-state kill switch. The UI
+ and CLI are unprivileged; fvpn-service runs as root under systemd and owns
+ the tunnel, firewall, DNS and routes.
+Filename: pool/main/forestvpn_1.1.0-1_arm64.deb
+Size: 5726094
+MD5sum: fb2a1cf69cc23178d28fbbb39bbc0dd5
+SHA1: 9dc40f8f32e1119b543c7fc1143ec4c1a89022c5
+SHA256: 8867a369fb733a71c6abf6a321ee173a48ae82f13e301250649118528e9191ff
+
+Package: forestvpn
+Version: 1.1.1-1
+Section: net
+Priority: optional
+Architecture: arm64
+Maintainer: ForestVPN Ops <ops@fvpn.net>
+Installed-Size: 12856
+Depends: libgtk-3-0t64 | libgtk-3-0, libgdk-pixbuf-2.0-0, libcairo2, libglib2.0-0t64 | libglib2.0-0, libdbus-1-3, libwebkit2gtk-4.1-0, libsoup-3.0-0, libjavascriptcoregtk-4.1-0, libgcc-s1, libc6 (>= 2.35), libayatana-appindicator3-1, glib-networking, xdg-utils, nftables, iproute2, polkitd | policykit-1, systemd
+Homepage: https://fvpn.net
+Description: ForestVPN desktop client.
+ Post-quantum WireGuard-compatible VPN with a kernel-state kill switch. The UI
+ and CLI are unprivileged; fvpn-service runs as root under systemd and owns
+ the tunnel, firewall, DNS and routes.
+Filename: pool/main/forestvpn_1.1.1-1_arm64.deb
+Size: 5829324
+MD5sum: f661f9e8d503f76c4c0324ac194e17a7
+SHA1: 25ab0f09c1ac0f1bfe2a877295cd3d2ba8c60599
+SHA256: b12f5f9f52f9194d92547aa9b780c94310623e9bc238d066e19015801fa039a3
+
+Package: forestvpn
+Version: 1.1.10-1
+Section: net
+Priority: optional
+Architecture: arm64
+Maintainer: ForestVPN Ops <ops@fvpn.net>
+Installed-Size: 15890
+Depends: libgtk-3-0t64 | libgtk-3-0, libgdk-pixbuf-2.0-0, libcairo2, libglib2.0-0t64 | libglib2.0-0, libdbus-1-3, libwebkit2gtk-4.1-0, libsoup-3.0-0, libjavascriptcoregtk-4.1-0, libgcc-s1, libc6 (>= 2.35), libayatana-appindicator3-1, glib-networking, xdg-utils, nftables, iproute2, polkitd | policykit-1, systemd
+Suggests: gnome-shell-extension-appindicator
+Homepage: https://fvpn.net
+Description: ForestVPN desktop client.
+ Post-quantum WireGuard-compatible VPN with a kernel-state kill switch. The UI
+ and CLI are unprivileged; fvpn-service runs as root under systemd and owns
+ the tunnel, firewall, DNS and routes.
+Filename: pool/main/forestvpn_1.1.10-1_arm64.deb
+Size: 7588070
+MD5sum: a221a229b8219365ea312e0917d1ab9a
+SHA1: 9e06ab738e23e988a12c7c07a68af096637c59f8
+SHA256: eda4f84f1e2840a1952ebbb8639333b3a14c5dad4d46a178dfba7025ee55c24d
+
+Package: forestvpn
+Version: 1.1.11-1
+Section: net
+Priority: optional
+Architecture: arm64
+Maintainer: ForestVPN Ops <ops@fvpn.net>
+Installed-Size: 15941
+Depends: libgtk-3-0t64 | libgtk-3-0, libgdk-pixbuf-2.0-0, libcairo2, libglib2.0-0t64 | libglib2.0-0, libdbus-1-3, libwebkit2gtk-4.1-0, libsoup-3.0-0, libjavascriptcoregtk-4.1-0, libgcc-s1, libc6 (>= 2.35), libayatana-appindicator3-1, glib-networking, xdg-utils, nftables, iproute2, polkitd | policykit-1, systemd
+Suggests: gnome-shell-extension-appindicator
+Homepage: https://fvpn.net
+Description: ForestVPN desktop client.
+ Post-quantum WireGuard-compatible VPN with a kernel-state kill switch. The UI
+ and CLI are unprivileged; fvpn-service runs as root under systemd and owns
+ the tunnel, firewall, DNS and routes.
+Filename: pool/main/forestvpn_1.1.11-1_arm64.deb
+Size: 7626844
+MD5sum: 58e630a4324189038a5268dbc2610f1d
+SHA1: a78e5ae3a30fa51a40d2a48a730afab3515c2845
+SHA256: fd9338a1db6b68e44f52e9298c6cf349cad7968a75aab5c250311a0700a9e0ad
+
+Package: forestvpn
+Version: 1.1.12-1
+Section: net
+Priority: optional
+Architecture: arm64
+Maintainer: ForestVPN Ops <ops@fvpn.net>
+Installed-Size: 16040
+Depends: libgtk-3-0t64 | libgtk-3-0, libgdk-pixbuf-2.0-0, libcairo2, libglib2.0-0t64 | libglib2.0-0, libdbus-1-3, libwebkit2gtk-4.1-0, libsoup-3.0-0, libjavascriptcoregtk-4.1-0, libgcc-s1, libc6 (>= 2.35), libayatana-appindicator3-1, glib-networking, xdg-utils, nftables, iproute2, polkitd | policykit-1, systemd
+Suggests: gnome-shell-extension-appindicator
+Homepage: https://fvpn.net
+Description: ForestVPN desktop client.
+ Post-quantum WireGuard-compatible VPN with a kernel-state kill switch. The UI
+ and CLI are unprivileged; fvpn-service runs as root under systemd and owns
+ the tunnel, firewall, DNS and routes.
+Filename: pool/main/forestvpn_1.1.12-1_arm64.deb
+Size: 7683558
+MD5sum: 970700bcb16e74184bb457093c384535
+SHA1: 12b6269a6ccbd68386d9494622eb92b4864be07b
+SHA256: b9cb9b4fa74c4a590b91a9ec3fb27815ed380cf463366a8bfef06af134cdcfd6
+
+Package: forestvpn
+Version: 1.1.14-1
+Section: net
+Priority: optional
+Architecture: arm64
+Maintainer: ForestVPN Ops <ops@fvpn.net>
+Installed-Size: 16229
+Depends: libgtk-3-0t64 | libgtk-3-0, libgdk-pixbuf-2.0-0, libcairo2, libglib2.0-0t64 | libglib2.0-0, libdbus-1-3, libwebkit2gtk-4.1-0, libsoup-3.0-0, libjavascriptcoregtk-4.1-0, libgcc-s1, libc6 (>= 2.35), libayatana-appindicator3-1, glib-networking, xdg-utils, nftables, iproute2, polkitd | policykit-1, systemd
+Suggests: gnome-shell-extension-appindicator
+Homepage: https://fvpn.net
+Description: ForestVPN desktop client.
+ Post-quantum WireGuard-compatible VPN with a kernel-state kill switch. The UI
+ and CLI are unprivileged; fvpn-service runs as root under systemd and owns
+ the tunnel, firewall, DNS and routes.
+Filename: pool/main/forestvpn_1.1.14-1_arm64.deb
+Size: 7804066
+MD5sum: 3e82c3f7ffd81a2da6c40c9a7c0f7998
+SHA1: 53c28b5798a9903ea03925ddcb25c52a704eb289
+SHA256: 4aaf5237e10a81f1da64b89b834eac074e7cf7b8f347ef99cac0156c12556f4a
+
+Package: forestvpn
+Version: 1.1.15-1
+Section: net
+Priority: optional
+Architecture: arm64
+Maintainer: ForestVPN Ops <ops@fvpn.net>
+Installed-Size: 16262
+Depends: libgtk-3-0t64 | libgtk-3-0, libgdk-pixbuf-2.0-0, libcairo2, libglib2.0-0t64 | libglib2.0-0, libdbus-1-3, libwebkit2gtk-4.1-0, libsoup-3.0-0, libjavascriptcoregtk-4.1-0, libgcc-s1, libc6 (>= 2.35), libayatana-appindicator3-1, glib-networking, xdg-utils, nftables, iproute2, polkitd | policykit-1, systemd
+Suggests: gnome-shell-extension-appindicator
+Homepage: https://fvpn.net
+Description: ForestVPN desktop client.
+ Post-quantum WireGuard-compatible VPN with a kernel-state kill switch. The UI
+ and CLI are unprivileged; fvpn-service runs as root under systemd and owns
+ the tunnel, firewall, DNS and routes.
+Filename: pool/main/forestvpn_1.1.15-1_arm64.deb
+Size: 7822624
+MD5sum: c32a72cf84f8899b70c4a5d412fc23df
+SHA1: 8ed4e708b6216ccc1d61235e01358864cc2fe1f1
+SHA256: caa3be04bc7fd12e3fceab5507bf615d510bc6477c4b3cd89a8afb6004b01bbb
+
+Package: forestvpn
+Version: 1.1.16-1
+Section: net
+Priority: optional
+Architecture: arm64
+Maintainer: ForestVPN Ops <ops@fvpn.net>
+Installed-Size: 16376
+Depends: libgtk-3-0t64 | libgtk-3-0, libgdk-pixbuf-2.0-0, libcairo2, libglib2.0-0t64 | libglib2.0-0, libdbus-1-3, libwebkit2gtk-4.1-0, libsoup-3.0-0, libjavascriptcoregtk-4.1-0, libgcc-s1, libc6 (>= 2.35), libayatana-appindicator3-1, glib-networking, xdg-utils, nftables, iproute2, polkitd | policykit-1, systemd
+Suggests: gnome-shell-extension-appindicator
+Homepage: https://fvpn.net
+Description: ForestVPN desktop client.
+ Post-quantum WireGuard-compatible VPN with a kernel-state kill switch. The UI
+ and CLI are unprivileged; fvpn-service runs as root under systemd and owns
+ the tunnel, firewall, DNS and routes.
+Filename: pool/main/forestvpn_1.1.16-1_arm64.deb
+Size: 7894954
+MD5sum: f81b055d63a49b298a289ba3b7694b09
+SHA1: f0963aafdb40d7ac9e4a684d7012116cd9c2d7ed
+SHA256: 6b9d81c8f57c6205d09c50fd747c847c854b99b10edcb73979ad4f808cae19bf
+
+Package: forestvpn
+Version: 1.1.17-1
+Section: net
+Priority: optional
+Architecture: arm64
+Maintainer: ForestVPN Ops <ops@fvpn.net>
+Installed-Size: 16652
+Depends: libgtk-3-0t64 | libgtk-3-0, libgdk-pixbuf-2.0-0, libcairo2, libglib2.0-0t64 | libglib2.0-0, libdbus-1-3, libwebkit2gtk-4.1-0, libsoup-3.0-0, libjavascriptcoregtk-4.1-0, libgcc-s1, libc6 (>= 2.35), libayatana-appindicator3-1, glib-networking, xdg-utils, nftables, iproute2, polkitd | policykit-1, systemd
+Suggests: gnome-shell-extension-appindicator
+Homepage: https://fvpn.net
+Description: ForestVPN desktop client.
+ Post-quantum WireGuard-compatible VPN with a kernel-state kill switch. The UI
+ and CLI are unprivileged; fvpn-service runs as root under systemd and owns
+ the tunnel, firewall, DNS and routes.
+Filename: pool/main/forestvpn_1.1.17-1_arm64.deb
+Size: 8088340
+MD5sum: ff6ef8266b1f655f02be1a88a26c6989
+SHA1: 5435ef8501ee1acd6c639bfc3c97c7e9837e393a
+SHA256: 3687a80b0be4fac295f73ce569176178baa72217022dfc9a76f5ba4801fda5e9
+
+Package: forestvpn
+Version: 1.1.2-1
+Section: net
+Priority: optional
+Architecture: arm64
+Maintainer: ForestVPN Ops <ops@fvpn.net>
+Installed-Size: 12860
+Depends: libgtk-3-0t64 | libgtk-3-0, libgdk-pixbuf-2.0-0, libcairo2, libglib2.0-0t64 | libglib2.0-0, libdbus-1-3, libwebkit2gtk-4.1-0, libsoup-3.0-0, libjavascriptcoregtk-4.1-0, libgcc-s1, libc6 (>= 2.35), libayatana-appindicator3-1, glib-networking, xdg-utils, nftables, iproute2, polkitd | policykit-1, systemd
+Homepage: https://fvpn.net
+Description: ForestVPN desktop client.
+ Post-quantum WireGuard-compatible VPN with a kernel-state kill switch. The UI
+ and CLI are unprivileged; fvpn-service runs as root under systemd and owns
+ the tunnel, firewall, DNS and routes.
+Filename: pool/main/forestvpn_1.1.2-1_arm64.deb
+Size: 5830356
+MD5sum: dcb38c15b1eb26fda2312538b2ecf0d2
+SHA1: 66cbb5e3988eb175788b99b05432454b38a3f8f0
+SHA256: 2cf855d6e2243de40219fea0d500d9f321d138b6a66da182c595b6978fd4d661
+
+Package: forestvpn
+Version: 1.1.3-1
+Section: net
+Priority: optional
+Architecture: arm64
+Maintainer: ForestVPN Ops <ops@fvpn.net>
+Installed-Size: 12864
+Depends: libgtk-3-0t64 | libgtk-3-0, libgdk-pixbuf-2.0-0, libcairo2, libglib2.0-0t64 | libglib2.0-0, libdbus-1-3, libwebkit2gtk-4.1-0, libsoup-3.0-0, libjavascriptcoregtk-4.1-0, libgcc-s1, libc6 (>= 2.35), libayatana-appindicator3-1, glib-networking, xdg-utils, nftables, iproute2, polkitd | policykit-1, systemd
+Homepage: https://fvpn.net
+Description: ForestVPN desktop client.
+ Post-quantum WireGuard-compatible VPN with a kernel-state kill switch. The UI
+ and CLI are unprivileged; fvpn-service runs as root under systemd and owns
+ the tunnel, firewall, DNS and routes.
+Filename: pool/main/forestvpn_1.1.3-1_arm64.deb
+Size: 5833522
+MD5sum: 677d8eb2faad0dcf2b6574158927c4fc
+SHA1: 80b8554a2530ab15e4ec7a1da15f607f60c51723
+SHA256: 208ce7b7af0e920c56ab81b8d9b49efd0a261dba9d1f29e0107cc845294ba00a
+
+Package: forestvpn
+Version: 1.1.4-1
+Section: net
+Priority: optional
+Architecture: arm64
+Maintainer: ForestVPN Ops <ops@fvpn.net>
+Installed-Size: 13804
+Depends: libgtk-3-0t64 | libgtk-3-0, libgdk-pixbuf-2.0-0, libcairo2, libglib2.0-0t64 | libglib2.0-0, libdbus-1-3, libwebkit2gtk-4.1-0, libsoup-3.0-0, libjavascriptcoregtk-4.1-0, libgcc-s1, libc6 (>= 2.35), libayatana-appindicator3-1, glib-networking, xdg-utils, nftables, iproute2, polkitd | policykit-1, systemd
+Homepage: https://fvpn.net
+Description: ForestVPN desktop client.
+ Post-quantum WireGuard-compatible VPN with a kernel-state kill switch. The UI
+ and CLI are unprivileged; fvpn-service runs as root under systemd and owns
+ the tunnel, firewall, DNS and routes.
+Filename: pool/main/forestvpn_1.1.4-1_arm64.deb
+Size: 6293704
+MD5sum: c3d00204bc1c12cc2461438b44c65120
+SHA1: cbba9d72f9cc307cde87c3eafaf9ba8f396f7f6c
+SHA256: dee90eda6ff547a3ce1a4dc89ad411bd14c27e76c9b9337b0ababb05bda8ea1c
+
+Package: forestvpn
+Version: 1.1.6-1
+Section: net
+Priority: optional
+Architecture: arm64
+Maintainer: ForestVPN Ops <ops@fvpn.net>
+Installed-Size: 14061
+Depends: libgtk-3-0t64 | libgtk-3-0, libgdk-pixbuf-2.0-0, libcairo2, libglib2.0-0t64 | libglib2.0-0, libdbus-1-3, libwebkit2gtk-4.1-0, libsoup-3.0-0, libjavascriptcoregtk-4.1-0, libgcc-s1, libc6 (>= 2.35), libayatana-appindicator3-1, glib-networking, xdg-utils, nftables, iproute2, polkitd | policykit-1, systemd
+Homepage: https://fvpn.net
+Description: ForestVPN desktop client.
+ Post-quantum WireGuard-compatible VPN with a kernel-state kill switch. The UI
+ and CLI are unprivileged; fvpn-service runs as root under systemd and owns
+ the tunnel, firewall, DNS and routes.
+Filename: pool/main/forestvpn_1.1.6-1_arm64.deb
+Size: 6477342
+MD5sum: 1980350134379caa6f2955a997b12517
+SHA1: 3c18f7052fa2a816b4cf5b375df7aa6acecf21bc
+SHA256: 20f89b65447a3c4ea0a9b771b0e5a0fb66780b137b41e3d9c7c997be149aeafd
+
+Package: forestvpn
+Version: 1.1.9-1
+Section: net
+Priority: optional
+Architecture: arm64
+Maintainer: ForestVPN Ops <ops@fvpn.net>
+Installed-Size: 15881
+Depends: libgtk-3-0t64 | libgtk-3-0, libgdk-pixbuf-2.0-0, libcairo2, libglib2.0-0t64 | libglib2.0-0, libdbus-1-3, libwebkit2gtk-4.1-0, libsoup-3.0-0, libjavascriptcoregtk-4.1-0, libgcc-s1, libc6 (>= 2.35), libayatana-appindicator3-1, glib-networking, xdg-utils, nftables, iproute2, polkitd | policykit-1, systemd
+Suggests: gnome-shell-extension-appindicator
+Homepage: https://fvpn.net
+Description: ForestVPN desktop client.
+ Post-quantum WireGuard-compatible VPN with a kernel-state kill switch. The UI
+ and CLI are unprivileged; fvpn-service runs as root under systemd and owns
+ the tunnel, firewall, DNS and routes.
+Filename: pool/main/forestvpn_1.1.9-1_arm64.deb
+Size: 7586286
+MD5sum: 5e0066fec07a9eac2a5bb643fb5b0ef1
+SHA1: 88c3049630711fa7d5b13126109504bc6152fcca
+SHA256: 1d1507148f60c4870ec8b450d2be2e7a58f09d3b165748e25765a470085b8979
+
+Package: forestvpn
+Version: 1.10.0-1
+Section: net
+Priority: optional
+Architecture: arm64
+Maintainer: ForestVPN Ops <ops@fvpn.net>
+Installed-Size: 22093
+Depends: libgtk-3-0t64 | libgtk-3-0, libgdk-pixbuf-2.0-0, libcairo2, libglib2.0-0t64 | libglib2.0-0, libdbus-1-3, libwebkit2gtk-4.1-0, libsoup-3.0-0, libjavascriptcoregtk-4.1-0, libgcc-s1, libc6 (>= 2.35), libayatana-appindicator3-1, glib-networking, xdg-utils, nftables, iproute2, polkitd | policykit-1, systemd
+Suggests: gnome-shell-extension-appindicator
+Homepage: https://fvpn.net
+Description: ForestVPN desktop client.
+ WireGuard-compatible VPN with ML-KEM-1024 post-quantum key exchange in current
+ versions and a kernel-state kill switch. The UI
+ and CLI are unprivileged; fvpn-service runs as root under systemd and owns
+ the tunnel, firewall, DNS and routes.
+Filename: pool/main/forestvpn_1.10.0-1_arm64.deb
+Size: 10131728
+MD5sum: cdfeeda9cc7b20b4149fde7d6a3e9656
+SHA1: a34cd472a831ee3c5236a7b1504139bece04e29b
+SHA256: 362633dab2ae6e71fce4904fe316eb3ca67e2bbe584a38e01f7a29f9cb32f4ee
+
+Package: forestvpn
+Version: 1.11.0-1
+Section: net
+Priority: optional
+Architecture: arm64
+Maintainer: ForestVPN Ops <ops@fvpn.net>
+Installed-Size: 22394
+Depends: libgtk-3-0t64 | libgtk-3-0, libgdk-pixbuf-2.0-0, libcairo2, libglib2.0-0t64 | libglib2.0-0, libdbus-1-3, libwebkit2gtk-4.1-0, libsoup-3.0-0, libjavascriptcoregtk-4.1-0, libgcc-s1, libc6 (>= 2.35), libayatana-appindicator3-1, glib-networking, xdg-utils, nftables, iproute2, polkitd | policykit-1, systemd
+Suggests: gnome-shell-extension-appindicator
+Homepage: https://fvpn.net
+Description: ForestVPN desktop client.
+ WireGuard-compatible VPN with ML-KEM-1024 post-quantum key exchange in current
+ versions and a kernel-state kill switch. The UI
+ and CLI are unprivileged; fvpn-service runs as root under systemd and owns
+ the tunnel, firewall, DNS and routes.
+Filename: pool/main/forestvpn_1.11.0-1_arm64.deb
+Size: 10304872
+MD5sum: 429bf5b33c1e91293f054cde78d3506d
+SHA1: d02b0b250b526a465716403827abe49d386e7002
+SHA256: d9b23957696799352f0d3acf694a06718e5548472a0da58edfa6276c026881e1
+
+Package: forestvpn
+Version: 1.2.0-1
+Section: net
+Priority: optional
+Architecture: arm64
+Maintainer: ForestVPN Ops <ops@fvpn.net>
+Installed-Size: 17211
+Depends: libgtk-3-0t64 | libgtk-3-0, libgdk-pixbuf-2.0-0, libcairo2, libglib2.0-0t64 | libglib2.0-0, libdbus-1-3, libwebkit2gtk-4.1-0, libsoup-3.0-0, libjavascriptcoregtk-4.1-0, libgcc-s1, libc6 (>= 2.35), libayatana-appindicator3-1, glib-networking, xdg-utils, nftables, iproute2, polkitd | policykit-1, systemd
+Suggests: gnome-shell-extension-appindicator
+Homepage: https://fvpn.net
+Description: ForestVPN desktop client.
+ Post-quantum WireGuard-compatible VPN with a kernel-state kill switch. The UI
+ and CLI are unprivileged; fvpn-service runs as root under systemd and owns
+ the tunnel, firewall, DNS and routes.
+Filename: pool/main/forestvpn_1.2.0-1_arm64.deb
+Size: 8389354
+MD5sum: 5248af0cd6c399a3afe141e062673242
+SHA1: 29dc3aacd569c6bf6577ff8c402513332a57f24e
+SHA256: 83cfd9fa3db437fb284da0e8487f31e6f6351988e6997241803813dc1ce7c950
+
+Package: forestvpn
+Version: 1.3.0-1
+Section: net
+Priority: optional
+Architecture: arm64
+Maintainer: ForestVPN Ops <ops@fvpn.net>
+Installed-Size: 17205
+Depends: libgtk-3-0t64 | libgtk-3-0, libgdk-pixbuf-2.0-0, libcairo2, libglib2.0-0t64 | libglib2.0-0, libdbus-1-3, libwebkit2gtk-4.1-0, libsoup-3.0-0, libjavascriptcoregtk-4.1-0, libgcc-s1, libc6 (>= 2.35), libayatana-appindicator3-1, glib-networking, xdg-utils, nftables, iproute2, polkitd | policykit-1, systemd
+Suggests: gnome-shell-extension-appindicator
+Homepage: https://fvpn.net
+Description: ForestVPN desktop client.
+ Post-quantum WireGuard-compatible VPN with a kernel-state kill switch. The UI
+ and CLI are unprivileged; fvpn-service runs as root under systemd and owns
+ the tunnel, firewall, DNS and routes.
+Filename: pool/main/forestvpn_1.3.0-1_arm64.deb
+Size: 8390528
+MD5sum: 0676119deafe9eba9087de672fec25ab
+SHA1: 11f1906516422c1857f297454dd7a4496e0d4d5a
+SHA256: f0389b4bf4e438cd793c2933ac0c894eecb744329dded52e307a695999874407
+
+Package: forestvpn
+Version: 1.4.0-1
+Section: net
+Priority: optional
+Architecture: arm64
+Maintainer: ForestVPN Ops <ops@fvpn.net>
+Installed-Size: 17565
+Depends: libgtk-3-0t64 | libgtk-3-0, libgdk-pixbuf-2.0-0, libcairo2, libglib2.0-0t64 | libglib2.0-0, libdbus-1-3, libwebkit2gtk-4.1-0, libsoup-3.0-0, libjavascriptcoregtk-4.1-0, libgcc-s1, libc6 (>= 2.35), libayatana-appindicator3-1, glib-networking, xdg-utils, nftables, iproute2, polkitd | policykit-1, systemd
+Suggests: gnome-shell-extension-appindicator
+Homepage: https://fvpn.net
+Description: ForestVPN desktop client.
+ Post-quantum WireGuard-compatible VPN with a kernel-state kill switch. The UI
+ and CLI are unprivileged; fvpn-service runs as root under systemd and owns
+ the tunnel, firewall, DNS and routes.
+Filename: pool/main/forestvpn_1.4.0-1_arm64.deb
+Size: 8599130
+MD5sum: d7443609391cd6dd26d6858b594b292a
+SHA1: 02baad290e9c8f4ce308534603fba223cb83d186
+SHA256: 5a968a702972ca8b80944955d4627c308a28562c047d2abb1450835641e4041b
+
+Package: forestvpn
+Version: 1.4.1-1
+Section: net
+Priority: optional
+Architecture: arm64
+Maintainer: ForestVPN Ops <ops@fvpn.net>
+Installed-Size: 17576
+Depends: libgtk-3-0t64 | libgtk-3-0, libgdk-pixbuf-2.0-0, libcairo2, libglib2.0-0t64 | libglib2.0-0, libdbus-1-3, libwebkit2gtk-4.1-0, libsoup-3.0-0, libjavascriptcoregtk-4.1-0, libgcc-s1, libc6 (>= 2.35), libayatana-appindicator3-1, glib-networking, xdg-utils, nftables, iproute2, polkitd | policykit-1, systemd
+Suggests: gnome-shell-extension-appindicator
+Homepage: https://fvpn.net
+Description: ForestVPN desktop client.
+ Post-quantum WireGuard-compatible VPN with a kernel-state kill switch. The UI
+ and CLI are unprivileged; fvpn-service runs as root under systemd and owns
+ the tunnel, firewall, DNS and routes.
+Filename: pool/main/forestvpn_1.4.1-1_arm64.deb
+Size: 8605766
+MD5sum: 5ca3ce4f28c8fd435e9e421d3efd4c38
+SHA1: 0bc55b5811af157d7d4002d721230cf3c60b3968
+SHA256: 27128851f417659ddf6fef50d71659010a88671b260c78720877777a1698af0a
+
+Package: forestvpn
+Version: 1.5.0-1
+Section: net
+Priority: optional
+Architecture: arm64
+Maintainer: ForestVPN Ops <ops@fvpn.net>
+Installed-Size: 17596
+Depends: libgtk-3-0t64 | libgtk-3-0, libgdk-pixbuf-2.0-0, libcairo2, libglib2.0-0t64 | libglib2.0-0, libdbus-1-3, libwebkit2gtk-4.1-0, libsoup-3.0-0, libjavascriptcoregtk-4.1-0, libgcc-s1, libc6 (>= 2.35), libayatana-appindicator3-1, glib-networking, xdg-utils, nftables, iproute2, polkitd | policykit-1, systemd
+Suggests: gnome-shell-extension-appindicator
+Homepage: https://fvpn.net
+Description: ForestVPN desktop client.
+ Post-quantum WireGuard-compatible VPN with a kernel-state kill switch. The UI
+ and CLI are unprivileged; fvpn-service runs as root under systemd and owns
+ the tunnel, firewall, DNS and routes.
+Filename: pool/main/forestvpn_1.5.0-1_arm64.deb
+Size: 8619882
+MD5sum: 9673f2630e6da481136aa4b83b753065
+SHA1: f1c35e824cf872cd53af241542ea9fc7a2d63458
+SHA256: e391d9e42e6b59319d16a47d6217542ea7af746d0d8bc398550ae2867cf56f8d
+
+Package: forestvpn
+Version: 1.6.0-1
+Section: net
+Priority: optional
+Architecture: arm64
+Maintainer: ForestVPN Ops <ops@fvpn.net>
+Installed-Size: 17713
+Depends: libgtk-3-0t64 | libgtk-3-0, libgdk-pixbuf-2.0-0, libcairo2, libglib2.0-0t64 | libglib2.0-0, libdbus-1-3, libwebkit2gtk-4.1-0, libsoup-3.0-0, libjavascriptcoregtk-4.1-0, libgcc-s1, libc6 (>= 2.35), libayatana-appindicator3-1, glib-networking, xdg-utils, nftables, iproute2, polkitd | policykit-1, systemd
+Suggests: gnome-shell-extension-appindicator
+Homepage: https://fvpn.net
+Description: ForestVPN desktop client.
+ Post-quantum WireGuard-compatible VPN with a kernel-state kill switch. The UI
+ and CLI are unprivileged; fvpn-service runs as root under systemd and owns
+ the tunnel, firewall, DNS and routes.
+Filename: pool/main/forestvpn_1.6.0-1_arm64.deb
+Size: 8689594
+MD5sum: e2ddc57a5ee7cbff8ca8c42a8a9e7609
+SHA1: 3fa343c725372e601079c44dc9a73088b2674ab1
+SHA256: ddf6b864108154a280c7c121457236a7ad2ac43025ae84e09466a81445ebdb51
+
+Package: forestvpn
+Version: 1.7.0-1
+Section: net
+Priority: optional
+Architecture: arm64
+Maintainer: ForestVPN Ops <ops@fvpn.net>
+Installed-Size: 18154
+Depends: libgtk-3-0t64 | libgtk-3-0, libgdk-pixbuf-2.0-0, libcairo2, libglib2.0-0t64 | libglib2.0-0, libdbus-1-3, libwebkit2gtk-4.1-0, libsoup-3.0-0, libjavascriptcoregtk-4.1-0, libgcc-s1, libc6 (>= 2.35), libayatana-appindicator3-1, glib-networking, xdg-utils, nftables, iproute2, polkitd | policykit-1, systemd
+Suggests: gnome-shell-extension-appindicator
+Homepage: https://fvpn.net
+Description: ForestVPN desktop client.
+ Post-quantum WireGuard-compatible VPN with a kernel-state kill switch. The UI
+ and CLI are unprivileged; fvpn-service runs as root under systemd and owns
+ the tunnel, firewall, DNS and routes.
+Filename: pool/main/forestvpn_1.7.0-1_arm64.deb
+Size: 8988550
+MD5sum: 24e8366cf182ac32e51a644207048d94
+SHA1: d36eb23740d1be62a586ce7b3fbadea042342810
+SHA256: 72c644a37543e6265199fba994cddba5f38a47359295be70877833e8bf61d42d
+
+Package: forestvpn
+Version: 1.8.0-1
+Section: net
+Priority: optional
+Architecture: arm64
+Maintainer: ForestVPN Ops <ops@fvpn.net>
+Installed-Size: 20422
+Depends: libgtk-3-0t64 | libgtk-3-0, libgdk-pixbuf-2.0-0, libcairo2, libglib2.0-0t64 | libglib2.0-0, libdbus-1-3, libwebkit2gtk-4.1-0, libsoup-3.0-0, libjavascriptcoregtk-4.1-0, libgcc-s1, libc6 (>= 2.35), libayatana-appindicator3-1, glib-networking, xdg-utils, nftables, iproute2, polkitd | policykit-1, systemd
+Suggests: gnome-shell-extension-appindicator
+Homepage: https://fvpn.net
+Description: ForestVPN desktop client.
+ Post-quantum WireGuard-compatible VPN with a kernel-state kill switch. The UI
+ and CLI are unprivileged; fvpn-service runs as root under systemd and owns
+ the tunnel, firewall, DNS and routes.
+Filename: pool/main/forestvpn_1.8.0-1_arm64.deb
+Size: 9097970
+MD5sum: 4095a73e48d48c3eade8645ea628ea53
+SHA1: d30085592c2c78c25dbd03631941ad744bfbc789
+SHA256: 3a71e8a0d49c97acad38300e52f19187c2f3a23e91ca0331a2622ee737dd4846
+
+Package: forestvpn
+Version: 1.8.1-1
+Section: net
+Priority: optional
+Architecture: arm64
+Maintainer: ForestVPN Ops <ops@fvpn.net>
+Installed-Size: 20418
+Depends: libgtk-3-0t64 | libgtk-3-0, libgdk-pixbuf-2.0-0, libcairo2, libglib2.0-0t64 | libglib2.0-0, libdbus-1-3, libwebkit2gtk-4.1-0, libsoup-3.0-0, libjavascriptcoregtk-4.1-0, libgcc-s1, libc6 (>= 2.35), libayatana-appindicator3-1, glib-networking, xdg-utils, nftables, iproute2, polkitd | policykit-1, systemd
+Suggests: gnome-shell-extension-appindicator
+Homepage: https://fvpn.net
+Description: ForestVPN desktop client.
+ Post-quantum WireGuard-compatible VPN with a kernel-state kill switch. The UI
+ and CLI are unprivileged; fvpn-service runs as root under systemd and owns
+ the tunnel, firewall, DNS and routes.
+Filename: pool/main/forestvpn_1.8.1-1_arm64.deb
+Size: 9098828
+MD5sum: 0f773eff9ac5e34315c3121bf907461a
+SHA1: 5d561366db64d700828a6e8145986e6dbecd2327
+SHA256: 11fd424d5f5d72f91bc3297f64c3a53068efdfc5e7d5319958c4ab9b99c6da9e
+
+Package: forestvpn
+Version: 1.9.0-1
+Section: net
+Priority: optional
+Architecture: arm64
+Maintainer: ForestVPN Ops <ops@fvpn.net>
+Installed-Size: 22080
+Depends: libgtk-3-0t64 | libgtk-3-0, libgdk-pixbuf-2.0-0, libcairo2, libglib2.0-0t64 | libglib2.0-0, libdbus-1-3, libwebkit2gtk-4.1-0, libsoup-3.0-0, libjavascriptcoregtk-4.1-0, libgcc-s1, libc6 (>= 2.35), libayatana-appindicator3-1, glib-networking, xdg-utils, nftables, iproute2, polkitd | policykit-1, systemd
+Suggests: gnome-shell-extension-appindicator
+Homepage: https://fvpn.net
+Description: ForestVPN desktop client.
+ Post-quantum WireGuard-compatible VPN with a kernel-state kill switch. The UI
+ and CLI are unprivileged; fvpn-service runs as root under systemd and owns
+ the tunnel, firewall, DNS and routes.
+Filename: pool/main/forestvpn_1.9.0-1_arm64.deb
+Size: 10098942
+MD5sum: c962d30809bf2c6791a69fc9cf801214
+SHA1: 6e093555c17223858ca269ab79c0cf9b0426d50e
+SHA256: e06123a9c597a56a59ebfa7537d8e20abe8e416b19bd5b7818886e4235ce49ae
